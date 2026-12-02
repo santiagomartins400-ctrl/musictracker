@@ -340,6 +340,8 @@ function renderLibGenres(){
 }
 function renderLibrary(){
   loadPlaylists(); renderPlaylistBar();
+  if(libSeg==='songs'){ $('#libGrid').hidden=true; $('#songsList').hidden=false; renderSongs(); return; }
+  $('#libGrid').hidden=false; $('#songsList').hidden=true; updateSongCount();
   const q=$('#q').value.trim().toLowerCase(), g=$('#lgenre').value;
   const cmp={
     'stars-desc':(a,b)=>b.stars-a.stars,'stars-asc':(a,b)=>a.stars-b.stars,'recent':(a,b)=>b.createdAt-a.createdAt,
@@ -747,7 +749,7 @@ async function spotifyConnect(){
   sessionStorage.setItem('sp_verifier', verifier);
   sessionStorage.setItem('sp_account', currentUser());
   const p = new URLSearchParams({client_id:SPOTIFY_CLIENT_ID, response_type:'code', redirect_uri:SPOTIFY_REDIRECT,
-    scope:'user-library-read', code_challenge_method:'S256', code_challenge:challenge});
+    scope:'user-library-read playlist-read-private playlist-read-collaborative', code_challenge_method:'S256', code_challenge:challenge});
   location.href = 'https://accounts.spotify.com/authorize?' + p.toString();
 }
 async function spotifyHandleRedirect(){
@@ -823,6 +825,158 @@ async function spotifyImport(){
 document.getElementById('btnSpotify').addEventListener('click', ()=>{
   if(spConnected()) spotifyImport(); else spotifyConnect();
 });
+
+/* ---------- Músicas importadas e importação de playlists do Spotify ---------- */
+var libSeg = 'albums';                     // 'albums' | 'songs' (separador da biblioteca)
+var songs = [];
+const SONGS_KEY = () => libKey() + ':songs';
+function loadSongs(){ try{ songs = JSON.parse(localStorage.getItem(SONGS_KEY())||'[]'); if(!Array.isArray(songs)) songs=[]; }catch(e){ songs = []; } }
+function saveSongs(){ try{ localStorage.setItem(SONGS_KEY(), JSON.stringify(songs)); }catch(e){} }
+function updateSongCount(){ loadSongs(); const c=$('#cnt-songs'); if(c) c.textContent = songs.length ? `(${songs.length})` : ''; }
+function renderSongs(){
+  loadSongs(); updateSongCount();
+  const box = $('#songsList');
+  const q = ($('#q').value||'').trim().toLowerCase();
+  const list = songs.filter(s => !q || `${s.title} ${s.artist} ${s.album||''}`.toLowerCase().includes(q));
+  if(!list.length){
+    box.innerHTML = `<div class="empty">${songs.length ? 'Nenhuma música encontrada.' : 'Ainda não tens músicas. Importa uma playlist do Spotify e as músicas soltas aparecem aqui.'}</div>`;
+    return;
+  }
+  box.innerHTML = list.map(s => `<div class="song-row">
+      ${s.cover ? `<img src="${esc(s.cover)}" alt="" loading="lazy">` : '<span class="song-ph" aria-hidden="true"></span>'}
+      <div class="song-meta"><b>${esc(s.title)}</b><small>${esc(s.artist)}${s.album ? ' · ' + esc(s.album) : ''}</small></div>
+      <button class="btn ghost" type="button" data-song-del="${esc(s.id)}" aria-label="Remover ${esc(s.title)}">Remover</button>
+    </div>`).join('');
+}
+document.querySelectorAll('[data-lseg]').forEach(b => b.addEventListener('click', () => {
+  libSeg = b.dataset.lseg;
+  document.querySelectorAll('[data-lseg]').forEach(x => { const on = x===b; x.classList.toggle('on', on); x.setAttribute('aria-selected', on); });
+  renderLibrary();
+}));
+document.getElementById('songsList').addEventListener('click', ev => {
+  const b = ev.target.closest('[data-song-del]'); if(!b) return;
+  loadSongs(); songs = songs.filter(s => s.id !== b.dataset.songDel); saveSongs(); renderSongs();
+});
+
+/* Link de playlist: aceita open.spotify.com/playlist/ID e spotify:playlist:ID */
+function playlistIdFrom(text){
+  const m = String(text||'').match(/playlist[\/:]([A-Za-z0-9]{10,})/);
+  return m ? m[1] : null;
+}
+async function spGet(url, tok){
+  const r = await fetch(url, {headers:{Authorization:'Bearer '+tok}});
+  const t = await r.text();
+  let j = {}; try{ j = JSON.parse(t); }catch(e){}
+  if(!r.ok) throw new Error(String(r.status) + ': ' + (j.error?.message || 'não foi possível ler'));
+  return j;
+}
+async function fetchPlaylist(id, tok){
+  const meta = await spGet(`https://api.spotify.com/v1/playlists/${id}?fields=name,owner(display_name)`, tok);
+  const tracks = [];
+  let url = `https://api.spotify.com/v1/playlists/${id}/tracks?limit=100&fields=items(is_local,track(id,name,artists(name),album(id,name,total_tracks,release_date,images,artists(name)))),next`;
+  while(url){
+    const j = await spGet(url, tok);
+    (j.items||[]).forEach(it => { if(it.track && it.track.id && !it.is_local) tracks.push(it.track); });
+    url = j.next;
+  }
+  return { name: meta.name || 'Playlist', owner: meta.owner?.display_name || '', tracks };
+}
+/* Separa: álbuns completos (ou quase) vs. músicas soltas */
+function analyzePlaylist(tracks){
+  const byAlbum = new Map(), singles = [];
+  tracks.forEach(t => {
+    const al = t.album;
+    if(!al || !al.id){ singles.push(t); return; }
+    const g = byAlbum.get(al.id) || { album: al, tracks: [] };
+    g.tracks.push(t); byAlbum.set(al.id, g);
+  });
+  const albums = [];
+  for(const g of byAlbum.values()){
+    const total = g.album.total_tracks || 0;
+    const need = total ? Math.max(3, Math.ceil(total * 0.6)) : 3;
+    if(g.tracks.length >= need) albums.push(g); else singles.push(...g.tracks);
+  }
+  return { albums, singles };
+}
+function openPlaylistImport(){
+  openModal(`
+    <div class="mhead"><h2>Importar playlist do Spotify</h2><button class="x" data-close aria-label="Fechar">×</button></div>
+    <div class="mbody">
+      <p class="adm-hint">Cola o link da playlist. Os álbuns completos vão para Álbuns e as músicas soltas para Músicas. Escolhes o que entra antes de confirmar.</p>
+      <div class="field"><label for="plUrl">Link da playlist</label><input id="plUrl" placeholder="https://open.spotify.com/playlist/…" autocomplete="off"></div>
+      <div class="form-actions"><button class="btn primary" type="button" id="plGo">Analisar</button></div>
+      <div id="plOut"></div>
+    </div>`);
+  document.getElementById('plGo').onclick = async () => {
+    const out = document.getElementById('plOut');
+    const id = playlistIdFrom(document.getElementById('plUrl').value);
+    if(!id){ out.innerHTML = '<p class="adm-hint">Esse link não parece ser de uma playlist do Spotify.</p>'; return; }
+    if(!spConnected()){
+      out.innerHTML = '<p class="adm-hint">Liga primeiro a conta do Spotify para ler a playlist.</p><div class="form-actions"><button class="btn primary" type="button" id="plConnect">Ligar Spotify</button></div>';
+      document.getElementById('plConnect').onclick = () => spotifyConnect();
+      return;
+    }
+    out.innerHTML = '<p class="adm-hint" role="status">A ler a playlist…</p>';
+    try{
+      const tok = await spotifyToken();
+      if(!tok){ out.innerHTML = '<p class="adm-hint">A ligação ao Spotify expirou. Liga de novo.</p>'; return; }
+      showPlaylistPreview(await fetchPlaylist(id, tok));
+    }catch(e){
+      out.innerHTML = `<p class="adm-hint" role="alert">Não foi possível ler a playlist (${esc(e.message)}). Confirma que o link está certo. Se for privada, volta a ligar o Spotify.</p>`;
+    }
+  };
+}
+function showPlaylistPreview(pl){
+  const { albums, singles } = analyzePlaylist(pl.tracks);
+  loadSongs();
+  const albumKeyOf = g => 'spotify-' + g.album.id;
+  const songKeyOf = t => 'spotify-track-' + t.id;
+  const albumRows = albums.map((g, i) => {
+    const exists = db.some(x => x.sourceId === albumKeyOf(g));
+    return `<label class="pick"><input type="checkbox" data-pa="${i}" ${exists ? 'disabled' : 'checked'}>
+      <span class="pick-main"><b>${esc(g.album.name)}</b><small>${esc((g.album.artists||[]).map(a=>a.name).join(', '))} · ${g.tracks.length} faixas na playlist</small></span>
+      ${exists ? '<em>Já está na biblioteca</em>' : ''}</label>`;
+  }).join('');
+  const songRows = singles.map((t, i) => {
+    const exists = songs.some(x => x.sourceId === songKeyOf(t));
+    return `<label class="pick"><input type="checkbox" data-ps="${i}" ${exists ? 'disabled' : 'checked'}>
+      <span class="pick-main"><b>${esc(t.name)}</b><small>${esc((t.artists||[]).map(a=>a.name).join(', '))}${t.album?.name ? ' · ' + esc(t.album.name) : ''}</small></span>
+      ${exists ? '<em>Já está nas músicas</em>' : ''}</label>`;
+  }).join('');
+  const out = document.getElementById('plOut');
+  out.innerHTML = `
+    <p class="pl-head"><b>${esc(pl.name)}</b>${pl.owner ? ' · ' + esc(pl.owner) : ''} — ${pl.tracks.length} faixas: ${albums.length} álbuns e ${singles.length} músicas soltas</p>
+    <p class="pick-h">Álbuns (${albums.length})</p>
+    <div class="pick-list">${albumRows || '<p class="adm-hint">Nenhum álbum completo nesta playlist.</p>'}</div>
+    <p class="pick-h">Músicas soltas (${singles.length})</p>
+    <div class="pick-list">${songRows || '<p class="adm-hint">Nenhuma música solta.</p>'}</div>
+    <div class="form-actions"><button class="btn primary" type="button" id="plAdd">Adicionar selecionados</button></div>`;
+  document.getElementById('plAdd').onclick = () => {
+    let addA = 0, addS = 0;
+    out.querySelectorAll('[data-pa]').forEach(c => {
+      if(!c.checked || c.disabled) return;
+      const g = albums[+c.dataset.pa], al = g.album;
+      db.unshift({ id:uid(), sourceId:albumKeyOf(g), artist:(al.artists||[]).map(x=>x.name).join(', '), title:al.name,
+        year:(al.release_date||'').slice(0,4), genre:'', cover:al.images?.[0]?.url||'', tracks:al.total_tracks||0,
+        stars:0, review:'', fav:false, createdAt:Date.now() });
+      addA++;
+    });
+    out.querySelectorAll('[data-ps]').forEach(c => {
+      if(!c.checked || c.disabled) return;
+      const t = singles[+c.dataset.ps];
+      songs.unshift({ id:uid(), sourceId:songKeyOf(t), title:t.name, artist:(t.artists||[]).map(x=>x.name).join(', '),
+        album:t.album?.name||'', cover:t.album?.images?.[0]?.url||'', createdAt:Date.now() });
+      addS++;
+    });
+    persist(); saveSongs();
+    closeModal();
+    toast(`${addA} álbuns e ${addS} músicas adicionados`, 4000);
+    libSeg = (addS && !addA) ? 'songs' : 'albums';
+    document.querySelectorAll('[data-lseg]').forEach(x => { const on = x.dataset.lseg===libSeg; x.classList.toggle('on', on); x.setAttribute('aria-selected', on); });
+    refreshAll();
+  };
+}
+document.getElementById('btnPlaylist').addEventListener('click', openPlaylistImport);
 
 /* ---------- Aviso de conduta (primeira entrada, em inglês) ---------- */
 function showTermsIfNeeded(){

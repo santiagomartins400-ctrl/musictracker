@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#0f1013">
 <meta charset="utf-8">
-<script>const APP_VERSION='2.39.28';</script>
+<script>const APP_VERSION='2.39.29';</script>
 <script>try{document.documentElement.dataset.mode=localStorage.getItem("music-tracker-mode")==="dark"?"dark":"light"}catch(e){document.documentElement.dataset.mode="light"}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Music Tracker</title>
@@ -88,6 +88,13 @@
     <section class="stats" id="stats"></section>
     <section class="breakdown" id="breakdown"></section>
     <section class="plbar" id="plBar" aria-label="Playlists"></section>
+    <section class="seg-bar" aria-label="Ver na biblioteca">
+      <div class="seg" role="tablist">
+        <button class="seg-b on" data-lseg="albums" type="button" role="tab" aria-selected="true">Álbuns</button>
+        <button class="seg-b" data-lseg="songs" type="button" role="tab" aria-selected="false">Músicas <span id="cnt-songs"></span></button>
+      </div>
+      <button class="btn ghost" type="button" id="btnPlaylist">Importar playlist do Spotify</button>
+    </section>
     <section class="tools">
       <div class="search"><input id="q" placeholder="Pesquisar na biblioteca…" autocomplete="off"></div>
       <select id="lgenre"></select>
@@ -110,6 +117,7 @@
       </select>
     </section>
     <section class="grid" id="libGrid"></section>
+    <section class="songs" id="songsList" hidden></section>
   </section>
 
   <section id="view-charts" class="hidden">

@@ -651,3 +651,29 @@ section[id^="view-"]:not(.hidden){animation:mIn .55s cubic-bezier(.2,.9,.25,1) b
 @keyframes authIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.auth-step{animation:none}}
 @media (max-width:480px){.modal.auth-glow .mhead{padding:24px 22px 0}.modal.auth-glow .mbody{padding:20px 22px 24px}}
+
+/* Biblioteca: separador Álbuns | Músicas e importação de playlists */
+[hidden]{display:none !important}
+.seg-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:6px 0 14px}
+.seg{display:inline-flex;padding:4px;border-radius:999px;background:var(--panel2);border:1px solid var(--line)}
+.seg-b{border:0;background:transparent;color:var(--muted);font-size:.88rem;font-weight:600;padding:9px 16px;border-radius:999px;cursor:pointer;font-family:inherit}
+.seg-b:hover{color:var(--text)}
+.seg-b.on{background:var(--panel);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.seg-b span{color:var(--muted);font-weight:500}
+.songs{display:grid;gap:8px}
+.song-row{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+.song-row img,.song-ph{width:44px;height:44px;border-radius:9px;flex:none;object-fit:cover;background:var(--panel2)}
+.song-meta{flex:1;min-width:0}
+.song-meta b{display:block;font-size:.95rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.song-meta small{color:var(--muted);font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.pl-head{margin:4px 0 12px;color:var(--muted);font-size:.92rem;line-height:1.5}
+.pl-head b{color:var(--text)}
+.pick-h{margin:16px 0 8px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pick-list{display:grid;gap:6px;max-height:300px;overflow:auto;padding-right:4px}
+.pick{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);cursor:pointer}
+.pick input{width:18px;height:18px;flex:none;accent-color:var(--accent)}
+.pick input:disabled{opacity:.4}
+.pick-main{flex:1;min-width:0}
+.pick-main b{display:block;font-size:.92rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pick-main small{display:block;color:var(--muted);font-size:.78rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pick em{font-style:normal;font-size:.76rem;color:var(--dim);white-space:nowrap}
