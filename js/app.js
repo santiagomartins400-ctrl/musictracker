@@ -667,6 +667,8 @@ function setTab(name){
   $('#view-catalog').classList.toggle('hidden',name!=='catalog');
   $('#view-library').classList.toggle('hidden',name!=='library');
   $('#view-charts').classList.toggle('hidden',name!=='charts');
+  $('#view-quiz').classList.toggle('hidden',name!=='quiz');
+  if(name==='quiz') showQuizHome();
   $('#view-vip').classList.toggle('hidden',name!=='vip');
   $('#view-home').classList.toggle('hidden',name!=='home');
   $('#view-profile').classList.toggle('hidden',name!=='profile');
@@ -1654,3 +1656,93 @@ setTab('home');
     }catch(e){ msg('Não foi possível carregar a lista. '+(e.message||'')); }
   });
 })();
+
+/* ---------- Quiz ---------- */
+const QUIZ_FALLBACK=[
+  {artist:'Radiohead',title:'OK Computer',genre:'Rock alternativo'},
+  {artist:'Daft Punk',title:'Discovery',genre:'Eletrónica'},
+  {artist:'Frank Ocean',title:'Blonde',genre:'R&B/Soul'},
+  {artist:'Miles Davis',title:'Kind of Blue',genre:'Jazz'},
+  {artist:'Nirvana',title:'Nevermind',genre:'Rock'},
+  {artist:'Amy Winehouse',title:'Back to Black',genre:'Soul'},
+  {artist:'Bob Marley',title:'Exodus',genre:'Reggae'},
+  {artist:'Kendrick Lamar',title:'good kid, m.A.A.d city',genre:'Hip-Hop'},
+  {artist:'Beyoncé',title:'Lemonade',genre:'Pop'},
+  {artist:'Pink Floyd',title:'The Dark Side of the Moon',genre:'Rock progressivo'},
+  {artist:'Amália Rodrigues',title:'Busto',genre:'Fado'},
+  {artist:'Stevie Wonder',title:'Songs in the Key of Life',genre:'Soul'}
+];
+const QUIZ_ROUNDS=10;
+let quiz={mode:null,n:0,score:0,q:null,answered:false};
+
+function quizPool(){
+  const mine=db.filter(a=>a.artist&&a.title).map(a=>({artist:a.artist,title:a.title,genre:a.genre||''}));
+  return mine.length>=4 ? mine : QUIZ_FALLBACK;
+}
+function shuffleArr(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+// Gera uma pergunta: a resposta certa e três erradas distintas
+function makeQuestion(mode){
+  const pool=quizPool();
+  const field = mode==='artist' ? 'artist' : mode==='album' ? 'title' : 'genre';
+  let src=pool.filter(x=>x[field]);
+  if(mode==='genre' && new Set(src.map(x=>x.genre)).size<4) src=QUIZ_FALLBACK;
+  const item=src[Math.floor(Math.random()*src.length)];
+  const correct=item[field];
+  const others=[...new Set(src.map(x=>x[field]).filter(v=>v!==correct))];
+  const wrong=shuffleArr(others).slice(0,3);
+  if(wrong.length<3) return makeQuestion(mode); // pool sem valores suficientes: tenta outro item
+  const prompt = mode==='artist' ? `De que artista é o álbum «${item.title}»?`
+               : mode==='album'  ? `Qual é um álbum de ${item.artist}?`
+               : `Que estilo musical é «${item.title}» de ${item.artist}?`;
+  return {prompt, options:shuffleArr([correct,...wrong]), correct};
+}
+function showQuizHome(){
+  quiz={mode:null,n:0,score:0,q:null,answered:false};
+  document.querySelectorAll('[data-quiz-mode]').forEach(b=>b.classList.remove('on'));
+  $('#qCard').innerHTML='<p class="adm-hint">Escolhe um tipo de quiz para começar.</p>';
+}
+function startQuiz(mode){
+  quiz={mode,n:0,score:0,q:null,answered:false};
+  document.querySelectorAll('[data-quiz-mode]').forEach(b=>b.classList.toggle('on',b.dataset.quizMode===mode));
+  nextQuestion();
+}
+function nextQuestion(){
+  if(quiz.n>=QUIZ_ROUNDS){ return showQuizEnd(); }
+  quiz.q=makeQuestion(quiz.mode); quiz.answered=false; quiz.n++;
+  $('#qCard').innerHTML=`
+    <div class="quiz-top"><span>Pergunta ${quiz.n} de ${QUIZ_ROUNDS}</span><span>${quiz.score} certas</span></div>
+    <h2 class="quiz-q">${esc(quiz.q.prompt)}</h2>
+    <div class="quiz-opts">${quiz.q.options.map((o,i)=>`<button type="button" class="quiz-opt" data-qopt="${i}">${esc(o)}</button>`).join('')}</div>
+    <p class="quiz-fb" id="qFb" aria-live="polite"></p>
+    <div class="quiz-next"><button type="button" class="btn primary" id="qNext" hidden>Seguinte</button></div>`;
+}
+function answerQuiz(btn){
+  if(quiz.answered) return;
+  quiz.answered=true;
+  const chosen=quiz.q.options[+btn.dataset.qopt];
+  const ok=chosen===quiz.q.correct;
+  if(ok) quiz.score++;
+  document.querySelectorAll('.quiz-opt').forEach(b=>{
+    b.disabled=true;
+    if(quiz.q.options[+b.dataset.qopt]===quiz.q.correct) b.classList.add('right');
+    else if(b===btn) b.classList.add('wrong');
+  });
+  $('#qFb').textContent = ok ? 'Acertaste!' : `Era ${quiz.q.correct}.`;
+  const nx=$('#qNext'); nx.hidden=false; nx.textContent = quiz.n>=QUIZ_ROUNDS ? 'Ver resultado' : 'Seguinte';
+}
+function showQuizEnd(){
+  const pct=Math.round(quiz.score/QUIZ_ROUNDS*100);
+  const msg = pct===100 ? 'Perfeito, conheces mesmo a música.' : pct>=60 ? 'Muito bem, estás no bom caminho.' : 'Há muito para descobrir. Joga outra vez.';
+  $('#qCard').innerHTML=`
+    <p class="eyebrow">Resultado</p>
+    <h2 class="quiz-q">${quiz.score} em ${QUIZ_ROUNDS} certas</h2>
+    <p class="adm-hint">${msg}</p>
+    <div class="quiz-next"><button type="button" class="btn primary" data-quiz-mode="${quiz.mode}">Jogar outra vez</button>
+    <button type="button" class="btn ghost" id="qBack">Escolher outro quiz</button></div>`;
+}
+$('#view-quiz').addEventListener('click',e=>{
+  const m=e.target.closest('[data-quiz-mode]'); if(m) return startQuiz(m.dataset.quizMode);
+  const opt=e.target.closest('.quiz-opt'); if(opt) return answerQuiz(opt);
+  if(e.target.closest('#qNext')) return nextQuestion();
+  if(e.target.closest('#qBack')) return showQuizHome();
+});

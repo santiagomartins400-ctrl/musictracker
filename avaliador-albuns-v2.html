@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#0f1013">
 <meta charset="utf-8">
-<script>const APP_VERSION='2.39.31';</script>
+<script>const APP_VERSION='2.39.32';</script>
 <script>try{document.documentElement.dataset.mode=localStorage.getItem("music-tracker-mode")==="dark"?"dark":"light"}catch(e){document.documentElement.dataset.mode="light"}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Music Tracker</title>
@@ -27,6 +27,7 @@
       <button class="tab nav-btn on" data-tab="home" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Início</span></button>
       <button class="tab nav-btn" data-tab="catalog" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>Pesquisa</span></button>
       <button class="tab nav-btn" data-tab="library" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v14M9 5v14M14 4l5 2-4.5 13-5-1.6"/></svg><span>Biblioteca</span></button>
+      <button class="tab nav-btn" data-tab="quiz" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 015 .5c0 1.7-2.5 2-2.5 3.7"/><path d="M12 17h.01"/></svg><span>Quiz</span></button>
       <button class="tab nav-btn" data-tab="profile" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.2-6 8-6s6.8 2 8 6"/></svg><span>Perfil</span></button>
     </nav>
     <div class="actions">
@@ -120,6 +121,19 @@
     <section class="songs" id="songsList" hidden></section>
   </section>
 
+  <section id="view-quiz" class="hidden">
+    <div class="hero compact">
+      <p class="eyebrow">Quiz</p>
+      <h1>Testa o que sabes</h1>
+      <p class="hero-sub">Dez perguntas por jogo. Usa os álbuns da tua biblioteca; se tiveres poucos, usamos uma lista de sugestões.</p>
+    </div>
+    <div class="themes" role="group" aria-label="Tipo de quiz" style="margin:8px 0 18px">
+      <button type="button" data-quiz-mode="artist">Quem é o artista?</button>
+      <button type="button" data-quiz-mode="album">Qual é o álbum?</button>
+      <button type="button" data-quiz-mode="genre">Qual é o estilo?</button>
+    </div>
+    <div class="quiz-card" id="qCard"><p class="adm-hint">Escolhe um tipo de quiz para começar.</p></div>
+  </section>
   <section id="view-charts" class="hidden">
     <div class="split">
       <aside class="side"><div class="tabs vtabs">
@@ -213,6 +227,8 @@
   <div><b>Instalar a app</b><small id="instText">No iPhone: abre no Safari, carrega em Partilhar e escolhe "Adicionar ao ecrã principal".</small></div>
   <button class="btn primary" id="instBtn" type="button" hidden>Instalar</button>
 </div>
+      <h2 class="sec-h">Aparência <small>modo e cor da app</small></h2>
+      <p class="adm-hint" style="margin:0 0 12px">Escolhe entre modo claro ou escuro e a cor de destaque. A escolha fica guardada neste dispositivo.</p>
       <div class="themes" id="modes" role="group" aria-label="Modo da app" style="margin-bottom:10px"><button type="button" data-mode-set="light" style="--sw1:#f5f5f7;--sw2:#ffffff">Claro</button><button type="button" data-mode-set="dark" style="--sw1:#0f1013;--sw2:#2a2d35">Escuro</button></div>
       <div class="themes" id="themes" role="group" aria-label="Cor da app"><button type="button" data-theme="azul" style="--sw1:#0071e3;--sw2:#2997ff">Azul</button><button type="button" data-theme="violeta" style="--sw1:#8b5cf6;--sw2:#ec4899">Violeta</button><button type="button" data-theme="oceano" style="--sw1:#06b6d4;--sw2:#3b82f6">Oceano</button><button type="button" data-theme="sol" style="--sw1:#f97316;--sw2:#ef4444">Sol</button><button type="button" data-theme="menta" style="--sw1:#10b981;--sw2:#84cc16">Menta</button></div>
     </div>
