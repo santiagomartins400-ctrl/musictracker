@@ -208,6 +208,11 @@ footer a:hover{color:var(--text)}
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0ms!important}
   [data-reveal],.hero [data-in]{opacity:1;transform:none}
 }
+.cookie{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:720px;margin:0 auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 20px 40px -20px rgba(0,0,0,.8)}
+.cookie[hidden]{display:none}
+.cookie p{margin:0;flex:1 1 280px;font-size:.92rem;color:var(--muted);line-height:1.55}
+.cookie a{color:var(--text)}
+.cookie .btn{flex:0 0 auto}
 </style>
 </head>
 <body>
@@ -228,9 +233,10 @@ footer a:hover{color:var(--text)}
 <main class="wrap">
   <div class="hero">
     <div>
-      <span class="badge" data-in style="--d:0ms"><span class="dot" aria-hidden="true"></span>Versão <span id="ver">2.39.29</span></span>
+      <span class="badge" data-in style="--d:0ms"><span class="dot" aria-hidden="true"></span>Versão <span id="ver">2.39.30</span></span>
       <h1 data-in style="--d:90ms">Avalia cada álbum <span class="grad">com critério.</span></h1>
-      <p class="lead" data-in style="--d:180ms">Pesquisa álbuns de qualquer artista e país, vê as capas e as artes e dá a cada álbum uma nota de meia em meia estrela, com a tua review.</p>
+      <p class="lead" data-in style="--d:180ms">Music Tracker é uma biblioteca pessoal para os álbuns que ouves. Pesquisas um artista, escolhes o país de origem e encontras os álbuns com capa e artes. Depois dás a cada um uma nota de 0,5 a 5 estrelas e escreves a tua review.</p>
+      <p class="small" data-in style="--d:220ms">Podes também importar a tua música do Spotify: álbuns guardados e playlists por link.</p>
       <div class="cta" data-in style="--d:270ms">
         <button class="btn primary" id="btnInstall" type="button">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
@@ -433,12 +439,16 @@ footer a:hover{color:var(--text)}
 
 <footer>
   <div class="wrap">
-    <span>© Music Tracker · Versão <span class="ver-s">2.39.29</span></span>
+    <span>© Music Tracker · Versão <span class="ver-s">2.39.30</span></span>
     <a href="privacidade.html">Privacidade</a>
   </div>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="cookie" id="cookieBar" hidden>
+  <p>Usamos apenas armazenamento do próprio navegador (localStorage) para guardar a biblioteca, as preferências e a cache das capas. Não usamos cookies de rastreio nem publicidade. <a href="privacidade.html">Saber mais</a></p>
+  <button class="btn primary" id="cookieOk" type="button">Entendi</button>
+</div>
 
 <script>
 /* Service worker (funcionamento offline) */
@@ -478,20 +488,40 @@ function showInstalled(){ btnInstall.hidden=true; instStatus.hidden=false; }
 if(isStandalone()) showInstalled();
 window.addEventListener('beforeinstallprompt',e=>{ e.preventDefault(); deferred=e; });
 window.addEventListener('appinstalled',()=>{ deferred=null; showInstalled(); toast('App instalada'); });
+function installHint(){
+  const ua=navigator.userAgent;
+  if(/iPhone|iPad|iPod/.test(ua)) return 'No Safari: toca em Partilhar e depois em “Adicionar ao ecrã principal”.';
+  if(/Android/.test(ua)) return 'No Chrome: toca em ⋮ e depois em “Instalar aplicação”.';
+  return 'No Chrome ou Edge: clica no ícone de instalação na barra de endereço, ou no menu ⋮ e depois em “Instalar Music Tracker”.';
+}
 btnInstall.addEventListener('click',async()=>{
   if(deferred){
     deferred.prompt();
     const choice=await deferred.userChoice;
     deferred=null;
     if(choice.outcome==='accepted') return;
+    toast('Instalação cancelada. Podes tentar de novo quando quiseres.', 4000);
+    return;
   }
   document.getElementById('instalar').scrollIntoView({behavior:'smooth'});
+  toast(installHint(), 7000);
 });
+
+/* Aviso de armazenamento */
+(function(){
+  const bar=document.getElementById('cookieBar');
+  let seen=false; try{ seen=localStorage.getItem('mt-cookie-ok')==='1'; }catch(e){}
+  if(!seen) bar.hidden=false;
+  document.getElementById('cookieOk').addEventListener('click',()=>{
+    try{ localStorage.setItem('mt-cookie-ok','1'); }catch(e){}
+    bar.hidden=true;
+  });
+})();
 
 /* Aviso discreto */
 const t=document.getElementById('toast');
 let tt;
-function toast(m){ t.textContent=m; t.classList.add('show'); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove('show'),2400); }
+function toast(m, ms){ t.textContent=m; t.classList.add('show'); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove('show'), ms||2400); }
 
 /* Capas reais da iTunes, por artista */
 /* Álbuns em destaque, sempre no topo */
@@ -501,7 +531,7 @@ const FEATURED=[
   {name:'The College Dropout', artist:'Kanye West', term:'Kanye West The College Dropout'},
 ];
 const ARTISTS=['Radiohead','Frank Ocean','Beyoncé','Amália Rodrigues','Daft Punk','Kendrick Lamar','Bob Marley','Miles Davis','Adele','Pink Floyd','Michael Jackson','Rihanna','Coldplay','Nirvana','Sade','Stevie Wonder','Pixies','Tame Impala','Bon Iver','Amy Winehouse','Madonna','Queen','The Beatles','David Bowie','Led Zeppelin','Kanye West','Lauryn Hill','Joni Mitchell','Nina Simone','Fleetwood Mac'];
-const BATCH=4, PER=8, TTL=12*3600*1000, CACHE_KEY='mt-covers-v2';
+const BATCH=3, PER=4, TTL=12*3600*1000, CACHE_KEY='mt-covers-v2';
 
 /* Cache no navegador: a segunda visita aparece logo, sem esperar pela iTunes */
 let cache={};
