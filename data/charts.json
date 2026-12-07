@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-02T20:28:51.403Z",
+  "updated": "2026-12-07T07:23:51.281Z",
   "global": {
     "albums": [
       {
         "rank": 1,
-        "title": "o\\i",
-        "artist": "Peter Gabriel",
-        "genre": "Rock",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/df/92/58df923b-ea4e-b9d6-65d4-fcaa57013812/PG24_PeterGabriel_OI_3000pxls.jpg/170x170bb.png",
-        "url": "https://music.apple.com/pt/album/o-i/6818148729?uo=2"
-      },
-      {
-        "rank": 2,
         "title": "Christmas (Deluxe 10th Anniversary Edition)",
         "artist": "Michael Bublé",
         "genre": "Festividades",
@@ -19,7 +11,7 @@
         "url": "https://music.apple.com/pt/album/christmas-deluxe-10th-anniversary-edition/1831874210?uo=2"
       },
       {
-        "rank": 3,
+        "rank": 2,
         "title": "Merry Christmas",
         "artist": "Mariah Carey",
         "genre": "Natal: Pop",
@@ -27,15 +19,15 @@
         "url": "https://music.apple.com/pt/album/merry-christmas/585972750?uo=2"
       },
       {
-        "rank": 4,
-        "title": "The Tears Inside - EP",
-        "artist": "Everen Hale",
-        "genre": "Country",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/8a/9d/038a9d44-d0b5-acc2-2479-b87d2c89c7ec/artwork.jpg/170x170bb.png",
-        "url": "https://music.apple.com/us/album/the-tears-inside-ep/6804471042?uo=2"
+        "rank": 3,
+        "title": "Cocoon",
+        "artist": "Morphine",
+        "genre": "Alternativa",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/0d/e6/670de61e-d45c-4265-2479-8a4eadaa03ad/0720841306702_Cover.jpg/170x170bb.png",
+        "url": "https://music.apple.com/pt/album/cocoon/6793997982?uo=2"
       },
       {
-        "rank": 5,
+        "rank": 4,
         "title": "Dandelion",
         "artist": "Ella Langley",
         "genre": "Country",
@@ -43,103 +35,39 @@
         "url": "https://music.apple.com/us/album/dandelion/1895159736?uo=2"
       },
       {
+        "rank": 5,
+        "title": "Christmas",
+        "artist": "Michael Bublé",
+        "genre": "Holiday",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/170x170bb.png",
+        "url": "https://music.apple.com/us/album/christmas/669854820?uo=2"
+      },
+      {
         "rank": 6,
-        "title": "The Very Best of The Beach Boys: Sounds of Summer",
-        "artist": "The Beach Boys",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e7/23/02/e7230264-d5a9-a3b0-9eee-c6af522781fb/13UABIM59247.rgb.jpg/170x170bb.png",
-        "url": "https://music.apple.com/us/album/the-very-best-of-the-beach-boys-sounds-of-summer/725823104?uo=2"
+        "title": "Oxygène (50th Anniversary Remastered Edition)",
+        "artist": "Jean-Michel Jarre",
+        "genre": "Ambient",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/4e/1b/834e1b5a-6394-e25c-ffeb-a50786fb4fb1/4099964277234.jpg/170x170bb.png",
+        "url": "https://music.apple.com/gb/album/oxyg%C3%A8ne-50th-anniversary-remastered-edition/6816011429?uo=2"
       },
       {
         "rank": 7,
-        "title": "Greatest Hits",
-        "artist": "Neil Young",
-        "genre": "Rock",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/45/41/4d45414c-6364-51cf-2874-7c8aa755caaa/mzi.oetoyyot.jpg/170x170bb.png",
-        "url": "https://music.apple.com/pt/album/greatest-hits/135132797?uo=2"
+        "title": "The Romantic",
+        "artist": "Bruno Mars",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/46/bf/ed46bf4e-7cb9-965a-54f3-03059977fe6c/075679589293.jpg/170x170bb.png",
+        "url": "https://music.apple.com/pt/album/the-romantic/1866732792?uo=2"
       },
       {
         "rank": 8,
-        "title": "CeeLo's Magic Moment",
-        "artist": "CeeLo Green",
-        "genre": "Holiday",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/0c/47/570c47fd-125f-e27b-af1d-4d6115c1b56a/075679959362.jpg/170x170bb.png",
-        "url": "https://music.apple.com/us/album/ceelos-magic-moment/564392095?uo=2"
+        "title": "O Melhor Lugar do Mundo",
+        "artist": "Novo Tom",
+        "genre": "Música religiosa",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/1d/df/8a/1ddf8a30-755c-6430-4513-3367066d5774/0.jpg/170x170bb.png",
+        "url": "https://music.apple.com/br/album/o-melhor-lugar-do-mundo/1186972836?uo=2"
       },
       {
         "rank": 9,
-        "title": "Legado: Ferrugem Canta Alcione (Ao Vivo)",
-        "artist": "Ferrugem",
-        "genre": "Brasileira",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/c9/1b/3cc91b83-9cf4-7f0a-2870-ad6909b65f74/1200220526697.jpg/170x170bb.png",
-        "url": "https://music.apple.com/br/album/legado-ferrugem-canta-alcione-ao-vivo/6837047996?uo=2"
-      },
-      {
-        "rank": 10,
-        "title": "NOW That's What I Call Christmas",
-        "artist": "Various Artists",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/95/59/2495592b-000c-a34a-49f9-79ded119d7fb/196872207750.jpg/170x170bb.png",
-        "url": "https://music.apple.com/gb/album/now-thats-what-i-call-christmas/1772699510?uo=2"
-      },
-      {
-        "rank": 11,
-        "title": "El Disc de La Marató 2026: Malalties neurodegeneratives i neuromusculars",
-        "artist": "Varios Artistas",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/eb/7f/e5eb7f22-3761-5c68-021c-25c9d87738ec/cover.jpg/170x170bb.png",
-        "url": "https://music.apple.com/es/album/el-disc-de-la-marat%C3%B3-2026-malalties/6830350156?uo=2"
-      },
-      {
-        "rank": 12,
-        "title": "As Canções Clássicas de Natal - 40 títulos de variedades e de música clássica para festejar Natal (Remastered)",
-        "artist": "Vários intérpretes",
-        "genre": "Natal",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/53/64/17/53641712-5aac-e906-d9c2-de3b853193cf/cover.jpg/170x170bb.png",
-        "url": "https://music.apple.com/pt/album/as-can%C3%A7%C3%B5es-cl%C3%A1ssicas-de-natal-40-t%C3%ADtulos-de/579362502?uo=2"
-      },
-      {
-        "rank": 13,
-        "title": "A Charlie Brown Christmas (Original 1965 TV Soundtrack) [2022 Mix]",
-        "artist": "Vince Guaraldi Trio",
-        "genre": "Christmas: Classic",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/69/09/b6/6909b604-c967-e6cf-6b9b-dba54e42a2f2/22CRGIM33543.rgb.jpg/170x170bb.png",
-        "url": "https://music.apple.com/us/album/a-charlie-brown-christmas-original-1965-tv/1650319526?uo=2"
-      },
-      {
-        "rank": 14,
-        "title": "AFIM ao vivo no Rio",
-        "artist": "Zé Ibarra",
-        "genre": "MPB",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/58/2d/58582ddf-09ae-1e7d-69ca-bc36d85c1034/711641310334.jpg/170x170bb.png",
-        "url": "https://music.apple.com/br/album/afim-ao-vivo-no-rio/6836478966?uo=2"
-      },
-      {
-        "rank": 15,
-        "title": "Only Number Ones (Deluxe Edition)",
-        "artist": "Cliff Richard",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/2f/56/9c2f560f-a9aa-1dc3-aff5-4a4d76eecd69/1200214965921.jpg/170x170bb.png",
-        "url": "https://music.apple.com/gb/album/only-number-ones-deluxe-edition/6808349010?uo=2"
-      },
-      {
-        "rank": 16,
-        "title": "LAPSUS",
-        "artist": "Ultraligera",
-        "genre": "Rock",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/1d/1b/2a1d1b93-f591-7a68-ab5e-55dbb4fedecb/1200214973834.jpg/170x170bb.png",
-        "url": "https://music.apple.com/es/album/lapsus/6812744463?uo=2"
-      },
-      {
-        "rank": 17,
-        "title": "In the Heart of the Moon",
-        "artist": "Ali Farka Touré & Toumani Diabaté",
-        "genre": "Mundo",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3d/f8/a6/3df8a636-ec51-75b1-37ba-039302501a0f/0859381180807.jpg/170x170bb.png",
-        "url": "https://music.apple.com/pt/album/in-the-heart-of-the-moon/1471581781?uo=2"
-      },
-      {
-        "rank": 18,
         "title": "Hallelujah! It's Christmas Again!",
         "artist": "Phil Wickham",
         "genre": "Christian",
@@ -147,143 +75,127 @@
         "url": "https://music.apple.com/us/album/hallelujah-its-christmas-again/6835557871?uo=2"
       },
       {
+        "rank": 10,
+        "title": "ABBA Gold: Greatest Hits",
+        "artist": "ABBA",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/us/album/abba-gold-greatest-hits/1422648512?uo=2"
+      },
+      {
+        "rank": 11,
+        "title": "A Jolly Christmas from Frank Sinatra (50th Anniversary Edition)",
+        "artist": "Frank Sinatra",
+        "genre": "Natal: Clássico",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b2/dd/ff/b2ddffc3-a222-6046-e40b-ddc154c9020b/13UAAIM05202.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/pt/album/a-jolly-christmas-from-frank-sinatra-50th/1440862061?uo=2"
+      },
+      {
+        "rank": 12,
+        "title": "Gold - 20 Super Hits",
+        "artist": "Boney M.",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features/21/d9/4d/dj.ncdclret.jpg/170x170bb.png",
+        "url": "https://music.apple.com/pt/album/gold-20-super-hits/220139558?uo=2"
+      },
+      {
+        "rank": 13,
+        "title": "THE JESUS GENERATION",
+        "artist": "Forrest Frank",
+        "genre": "Christian",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/5d/b2/aa5db205-ba4f-0c54-a40d-6b7bc4766d02/075679547330.jpg/170x170bb.png",
+        "url": "https://music.apple.com/us/album/the-jesus-generation/6830512369?uo=2"
+      },
+      {
+        "rank": 14,
+        "title": "Mylo Xyloto",
+        "artist": "Coldplay",
+        "genre": "Alternativo",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fa/41/1c/fa411c37-7a65-8a3e-71c9-4b566c49617c/5099967983858_1562x1562_300dpi.jpg/170x170bb.png",
+        "url": "https://music.apple.com/br/album/mylo-xyloto/726372830?uo=2"
+      },
+      {
+        "rank": 15,
+        "title": "NOW That's What I Call Christmas",
+        "artist": "Various Artists",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/95/59/2495592b-000c-a34a-49f9-79ded119d7fb/196872207750.jpg/170x170bb.png",
+        "url": "https://music.apple.com/gb/album/now-thats-what-i-call-christmas/1772699510?uo=2"
+      },
+      {
+        "rank": 16,
+        "title": "El Disc de La Marató 2026: Malalties neurodegeneratives i neuromusculars",
+        "artist": "Varios Artistas",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/eb/7f/e5eb7f22-3761-5c68-021c-25c9d87738ec/cover.jpg/170x170bb.png",
+        "url": "https://music.apple.com/es/album/el-disc-de-la-marat%C3%B3-2026-malalties/6830350156?uo=2"
+      },
+      {
+        "rank": 17,
+        "title": "Letta",
+        "artist": "Letta Mbulu",
+        "genre": "Soul",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/04/fd/77/04fd77c7-75eb-cd78-c49f-01ba1cde37d6/19UMGIM46800.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/pt/album/letta/1465956498?uo=2"
+      },
+      {
+        "rank": 18,
+        "title": "Brainrot Alarm – Anniversary EP - EP",
+        "artist": "szymeksy",
+        "genre": "Dance",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/3e/65/783e6550-f12b-07ce-3936-9fbfca77d5e8/1141597.jpg/170x170bb.png",
+        "url": "https://music.apple.com/br/album/brainrot-alarm-anniversary-ep-ep/6780975391?uo=2"
+      },
+      {
         "rank": 19,
-        "title": "Marília Mendonça (Ao Vivo)",
-        "artist": "Marília Mendonça",
-        "genre": "Sertanejo",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1e/68/40/1e684061-025d-60a4-28d6-16cb4e0b37b7/7891430399023.jpg/170x170bb.png",
-        "url": "https://music.apple.com/br/album/mar%C3%ADlia-mendon%C3%A7a-ao-vivo/1087546611?uo=2"
+        "title": "Only Number Ones (Deluxe Edition)",
+        "artist": "Cliff Richard",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/2f/56/9c2f560f-a9aa-1dc3-aff5-4a4d76eecd69/1200214965921.jpg/170x170bb.png",
+        "url": "https://music.apple.com/gb/album/only-number-ones-deluxe-edition/6808349010?uo=2"
       },
       {
         "rank": 20,
-        "title": "Christmas Album",
-        "artist": "Varios Artistas",
-        "genre": "Festividades",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/15/41/ce/1541cebb-e3fa-cdc3-29c3-d60d9f948251/886446180229.jpg/170x170bb.png",
-        "url": "https://music.apple.com/es/album/christmas-album/1169564136?uo=2"
+        "title": "LAPSUS",
+        "artist": "Ultraligera",
+        "genre": "Rock",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/1d/1b/2a1d1b93-f591-7a68-ab5e-55dbb4fedecb/1200214973834.jpg/170x170bb.png",
+        "url": "https://music.apple.com/es/album/lapsus/6812744463?uo=2"
       },
       {
         "rank": 21,
-        "title": "Pretaluz (Backlight)",
-        "artist": "Waldemar Bastos",
-        "genre": "Mundo",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/70/56/43705641-59d3-402b-edf3-9320ba3d7b07/0680899002929.png/170x170bb.png",
-        "url": "https://music.apple.com/pt/album/pretaluz-backlight/732790963?uo=2"
+        "title": "Christmas Album",
+        "artist": "Vários intérpretes",
+        "genre": "Festividades",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/15/41/ce/1541cebb-e3fa-cdc3-29c3-d60d9f948251/886446180229.jpg/170x170bb.png",
+        "url": "https://music.apple.com/pt/album/christmas-album/1169564136?uo=2"
       },
       {
         "rank": 22,
-        "title": "Dominguinho",
-        "artist": "João Gomes, Mestrinho & Jota.pê",
-        "genre": "MPB",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/22/a8/bd22a8f9-4791-4271-4e8a-a51e58fca8c2/cover.jpg/170x170bb.png",
-        "url": "https://music.apple.com/br/album/dominguinho/1807134863?uo=2"
+        "title": "r e v e l a t 1 0 n s",
+        "artist": "STARSET",
+        "genre": "Rock",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/0f/bc/280fbc08-3f98-3d04-b0a1-0d73455920ef/26CRGIM57298.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/us/album/r-e-v-e-l-a-t-1-0-n-s/6836062087?uo=2"
       },
       {
         "rank": 23,
-        "title": "Even In The Quietest Moments... (Remastered 2026)",
-        "artist": "Supertramp",
-        "genre": "Rock",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/c5/0e/09c50ebf-2f8a-055b-3f57-ecce12f8f1c9/26UMGIM11002.rgb.jpg/170x170bb.png",
-        "url": "https://music.apple.com/es/album/even-in-the-quietest-moments-remastered-2026/1880517381?uo=2"
+        "title": "Artcore",
+        "artist": "Astrix & Infected Mushroom",
+        "genre": "Trance",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/07/00/ea/0700ea2b-6251-a374-ea13-08d23c27a04f/192641281105_Cover.jpg/170x170bb.png",
+        "url": "https://music.apple.com/br/album/artcore/1455693634?uo=2"
       },
       {
         "rank": 24,
-        "title": "The Show Must Go On: The Very Best of Leo Sayer",
-        "artist": "Leo Sayer",
+        "title": "WHAM! 10 Days in China - The Live EP - EP",
+        "artist": "Wham!",
         "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/82/f9/41/mzi.tubkqmbt.jpg/170x170bb.png",
-        "url": "https://music.apple.com/pt/album/the-show-must-go-on-the-very-best-of-leo-sayer/342937868?uo=2"
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/d8/82/9dd882f9-154c-74fe-a689-0e809c56f644/196874733516.jpg/170x170bb.png",
+        "url": "https://music.apple.com/gb/album/wham-10-days-in-china-the-live-ep-ep/6806323527?uo=2"
       },
       {
         "rank": 25,
-        "title": "Ao Vivo No Rio (feat. Guilherme Lirio)",
-        "artist": "Dora Morelenbaum",
-        "genre": "MPB",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/ff/f2/9afff267-ed14-f804-21b7-25a4a1ebfc58/711641189190.jpg/170x170bb.png",
-        "url": "https://music.apple.com/br/album/ao-vivo-no-rio-feat-guilherme-lirio/6835463818?uo=2"
-      },
-      {
-        "rank": 26,
-        "title": "Thriller (25th Anniversary) [Deluxe Edition]",
-        "artist": "Michael Jackson",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b5/58/d3/b558d32f-24fd-c889-d544-bc4c96f6113e/dj.oinzmlgt.jpg/170x170bb.png",
-        "url": "https://music.apple.com/es/album/thriller-25th-anniversary-deluxe-edition/273048762?uo=2"
-      },
-      {
-        "rank": 27,
-        "title": "Never Can Say Goodbye",
-        "artist": "Trijntje Oosterhuis",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/f8/df/6a/f8df6a84-ee5f-8a86-c649-0e5334bde077/05099960833655.jpg/170x170bb.png",
-        "url": "https://music.apple.com/pt/album/never-can-say-goodbye/715824237?uo=2"
-      },
-      {
-        "rank": 28,
-        "title": "THIS MUSIC MAY CONTAIN HOPE.",
-        "artist": "RAYE",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/05/10/5005106d-bb8a-32db-1172-f18405cf4a46/820200038890.jpg/170x170bb.png",
-        "url": "https://music.apple.com/us/album/this-music-may-contain-hope/1871085677?uo=2"
-      },
-      {
-        "rank": 29,
-        "title": "Rumours (2001 Remaster)",
-        "artist": "Fleetwood Mac",
-        "genre": "Rock",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d3/94/13/d39413b7-f646-e6a6-17b6-de58e899ddc2/603497848416.jpg/170x170bb.png",
-        "url": "https://music.apple.com/br/album/rumours-2001-remaster/1483708628?uo=2"
-      },
-      {
-        "rank": 30,
-        "title": "NOW That's What I Call Music! 125",
-        "artist": "Various Artists",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/59/34/0c5934ff-a401-bf80-7d05-9b649e690d71/196874454275.jpg/170x170bb.png",
-        "url": "https://music.apple.com/gb/album/now-thats-what-i-call-music-125/6825005024?uo=2"
-      },
-      {
-        "rank": 31,
-        "title": "Pearl Harbor - Original Motion Picture Soundtrack",
-        "artist": "Hans Zimmer",
-        "genre": "Banda sonora",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/03/4e/57034ee1-2719-51b5-ecfe-b4cc56e6ae10/mzi.szmtwkur.jpg/170x170bb.png",
-        "url": "https://music.apple.com/es/album/pearl-harbor-original-motion-picture-soundtrack/98416611?uo=2"
-      },
-      {
-        "rank": 32,
-        "title": "Elemental",
-        "artist": "Tears for Fears",
-        "genre": "Rock",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/b8/8d/52b88da7-37ef-5246-4c71-d85d83217196/00731451487521.rgb.jpg/170x170bb.png",
-        "url": "https://music.apple.com/pt/album/elemental/1440912774?uo=2"
-      },
-      {
-        "rank": 33,
-        "title": "Good Weather For Immaculate Conception",
-        "artist": "Alanis Morissette",
-        "genre": "Holiday",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/0b/05/c00b0532-1bd3-de7b-14d4-482e2f82be21/00823375487272_Cover.jpg/170x170bb.png",
-        "url": "https://music.apple.com/us/album/good-weather-for-immaculate-conception/6816116333?uo=2"
-      },
-      {
-        "rank": 34,
-        "title": "Jorge & Mateus - Live In London - At the Royal Albert Hall",
-        "artist": "Jorge & Mateus",
-        "genre": "Sertanejo",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/c7/4a/c4c74aec-c44b-2bb5-8d8c-0ced03c777cf/7891430282424.jpg/170x170bb.png",
-        "url": "https://music.apple.com/br/album/jorge-mateus-live-in-london-at-the-royal-albert-hall/734439382?uo=2"
-      },
-      {
-        "rank": 35,
-        "title": "Greatest",
-        "artist": "Duran Duran",
-        "genre": "Pop/Rock",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7c/bd/e0/7cbde0e8-7a1c-cfac-1747-11df33047364/5099902615950_1500x1500_300dpi.jpg/170x170bb.png",
-        "url": "https://music.apple.com/gb/album/greatest/709402821?uo=2"
-      },
-      {
-        "rank": 36,
         "title": "El Último De La Fila Directo 2026",
         "artist": "El Último de la Fila",
         "genre": "Pop en español",
@@ -291,116 +203,204 @@
         "url": "https://music.apple.com/es/album/el-%C3%BAltimo-de-la-fila-directo-2026/6814495737?uo=2"
       },
       {
-        "rank": 37,
-        "title": "Born to Be Wild: The Best of Steppenwolf",
-        "artist": "Steppenwolf",
+        "rank": 26,
+        "title": "Backstreet Boys",
+        "artist": "Backstreet Boys",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/05/72/4f/05724f66-734b-9c82-8fa9-5df89b0d1726/mzi.hymiiwyl.jpg/170x170bb.png",
+        "url": "https://music.apple.com/pt/album/backstreet-boys/217939591?uo=2"
+      },
+      {
+        "rank": 27,
+        "title": "The Lord of the Rings: The Fellowship of the Ring (Original Motion Picture Soundtrack)",
+        "artist": "Howard Shore",
+        "genre": "Trilha sonora original",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/de/f5/cddef582-a63b-1119-8983-53105a8f494d/mzi.bwecfgra.jpg/170x170bb.png",
+        "url": "https://music.apple.com/br/album/the-lord-of-the-rings-the-fellowship/323714092?uo=2"
+      },
+      {
+        "rank": 28,
+        "title": "The Boys of Dungeon Lane (Special Edition)",
+        "artist": "Paul McCartney",
         "genre": "Rock",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/61/f6/0d/61f60d42-7aeb-fdb5-8e5b-56b1b0c5edd2/00602567824435.rgb.jpg/170x170bb.png",
-        "url": "https://music.apple.com/pt/album/born-to-be-wild-the-best-of-steppenwolf/1425252767?uo=2"
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/f4/de/e2f4de72-31a9-59ad-27bf-66c4a86fac61/26UM1IM13715.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/gb/album/the-boys-of-dungeon-lane-special-edition/6817101254?uo=2"
+      },
+      {
+        "rank": 29,
+        "title": "A Charlie Brown Christmas (Original 1965 TV Soundtrack) [2022 Mix]",
+        "artist": "Vince Guaraldi Trio",
+        "genre": "Christmas: Classic",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/69/09/b6/6909b604-c967-e6cf-6b9b-dba54e42a2f2/22CRGIM33543.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/us/album/a-charlie-brown-christmas-original-1965-tv/1650319526?uo=2"
+      },
+      {
+        "rank": 30,
+        "title": "Rule the World: The Greatest Hits",
+        "artist": "Tears for Fears",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/75/a4/be75a4a4-9186-5bd9-850b-60b530ea70b0/17UM1IM32575.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/br/album/rule-the-world-the-greatest-hits/1440759345?uo=2"
+      },
+      {
+        "rank": 31,
+        "title": "Christmas Hits",
+        "artist": "Various Artists",
+        "genre": "Christmas",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/f2/e0/caf2e0c0-25f5-9d55-0d2b-544467805d0a/5059460045187.jpg/170x170bb.png",
+        "url": "https://music.apple.com/gb/album/christmas-hits/1530204338?uo=2"
+      },
+      {
+        "rank": 32,
+        "title": "LA MAKETA",
+        "artist": "Estopa",
+        "genre": "Pop en español",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/a0/15/14a0159b-3a20-1781-08f5-7f3d2cbd392c/196874576571.jpg/170x170bb.png",
+        "url": "https://music.apple.com/es/album/la-maketa/6819148825?uo=2"
+      },
+      {
+        "rank": 33,
+        "title": "The Last Show: One More for the Road - The Finale (Live From Nashville)",
+        "artist": "Alan Jackson",
+        "genre": "Country",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/41/7b/68417bcb-8002-8a17-0445-a595b5d828b6/26UM1IM09872.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/us/album/the-last-show-one-more-for-the-road-the-finale/6818279731?uo=2"
+      },
+      {
+        "rank": 34,
+        "title": "Backstreet's Back",
+        "artist": "Backstreet Boys",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/ac/53/e6/ac53e697-0950-c70c-30eb-da54d8fad9f3/dj.zlkkztnc.jpg/170x170bb.png",
+        "url": "https://music.apple.com/br/album/backstreets-back/533020724?uo=2"
+      },
+      {
+        "rank": 35,
+        "title": "This is Home",
+        "artist": "The Hawkstone Farmers Choir",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/3b/01/003b0170-9fd6-571e-ac81-05cb9755dd60/885288483567.jpg/170x170bb.png",
+        "url": "https://music.apple.com/gb/album/this-is-home/6808612182?uo=2"
+      },
+      {
+        "rank": 36,
+        "title": "Rocío Jurado - En Directo",
+        "artist": "Rocío Jurado",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/f2/6e/66f26e89-4692-92a3-fef6-e27201877632/196874717752.jpg/170x170bb.png",
+        "url": "https://music.apple.com/es/album/roc%C3%ADo-jurado-en-directo/6841027147?uo=2"
+      },
+      {
+        "rank": 37,
+        "title": "Amira",
+        "artist": "Amira Willighagen",
+        "genre": "Música clássica",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3a/da/d9/3adad9a2-08a8-a8d3-a878-5f56e670471d/886444446990.jpg/170x170bb.png",
+        "url": "https://music.apple.com/br/album/amira/840754270?uo=2"
       },
       {
         "rank": 38,
-        "title": "reputation",
-        "artist": "Taylor Swift",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/e6/06/ebe606da-e00f-82d3-47f3-b79904eed541/17UM1IM24651.rgb.jpg/170x170bb.png",
-        "url": "https://music.apple.com/br/album/reputation/1440933849?uo=2"
+        "title": "The Very Best Of Diana Krall (International iTunes Version)",
+        "artist": "Diana Krall",
+        "genre": "Jazz",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/06/1f/31061f75-4510-6450-e218-79b26049a953/07UMGIM11974.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/pt/album/the-very-best-of-diana-krall-international-itunes-version/1440747813?uo=2"
       },
       {
         "rank": 39,
-        "title": "Christmas Album",
-        "artist": "Various Artists",
-        "genre": "Christmas",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/15/41/ce/1541cebb-e3fa-cdc3-29c3-d60d9f948251/886446180229.jpg/170x170bb.png",
-        "url": "https://music.apple.com/gb/album/christmas-album/1169564136?uo=2"
+        "title": "Good Weather For Immaculate Conception",
+        "artist": "Alanis Morissette",
+        "genre": "Holiday",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/0b/05/c00b0532-1bd3-de7b-14d4-482e2f82be21/00823375487272_Cover.jpg/170x170bb.png",
+        "url": "https://music.apple.com/us/album/good-weather-for-immaculate-conception/6816116333?uo=2"
       },
       {
         "rank": 40,
-        "title": "CUANDO SEA GRANDE",
-        "artist": "Alleh",
-        "genre": "Pop en español",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/be/4d/36be4d07-145c-f740-9655-075e986d1905/196874962947.jpg/170x170bb.png",
-        "url": "https://music.apple.com/es/album/cuando-sea-grande/6830438487?uo=2"
+        "title": "Coming Around Again",
+        "artist": "Carly Simon",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/d7/f4/dbd7f48c-3fc8-3b01-edcf-a6b25e2a3f67/mzi.uofvzwkh.jpg/170x170bb.png",
+        "url": "https://music.apple.com/br/album/coming-around-again/272189025?uo=2"
       },
       {
         "rank": 41,
-        "title": "Laudamus Te",
-        "artist": "Taizé",
-        "genre": "Cristã e gospel",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/6b/98/54/6b98544a-8561-19e0-d6d6-b57aac5d7d74/cover.jpg/170x170bb.png",
-        "url": "https://music.apple.com/pt/album/laudamus-te/1320172300?uo=2"
+        "title": "Christmas Carols (Traditional Christmas Songs, Hymns & Xmas Carols)",
+        "artist": "The Oxford Trinity Choir",
+        "genre": "Christmas",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/04/8c/2a/048c2a7e-2116-8f5c-6097-1234205058c5/5060488940446.png/170x170bb.png",
+        "url": "https://music.apple.com/gb/album/christmas-carols-traditional-christmas-songs-hymns/1178587039?uo=2"
       },
       {
         "rank": 42,
-        "title": "Gold: Greatest Hits",
-        "artist": "Carpenters",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/60/e3/8a60e389-06f5-b075-4ae9-f3e77e583b13/00602567822059.rgb.jpg/170x170bb.png",
-        "url": "https://music.apple.com/us/album/gold-greatest-hits/1413927531?uo=2"
+        "title": "FUDGE",
+        "artist": "Michael Kiwanuka",
+        "genre": "Alternative",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/87/68/8a8768b3-d686-dac5-25da-fca1ea373114/25UMGIM95889.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/gb/album/fudge/1828246469?uo=2"
       },
       {
         "rank": 43,
-        "title": "Clube da Esquina",
-        "artist": "Milton Nascimento & Lô Borges",
-        "genre": "MPB",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/16/fe/be/16febeb7-b081-c66c-a26b-1f7cd097bd45/19UMGIM66061.rgb.jpg/170x170bb.png",
-        "url": "https://music.apple.com/br/album/clube-da-esquina/1473446573?uo=2"
+        "title": "Posible",
+        "artist": "Bunbury",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/eb/ee/3b/ebee3be7-d38b-30b3-edea-6f9226fdeb62/190295253509.jpg/170x170bb.png",
+        "url": "https://music.apple.com/es/album/posible/1500578061?uo=2"
       },
       {
         "rank": 44,
-        "title": "Airplane Mode",
-        "artist": "James Blunt",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/8e/2b/178e2b94-8f53-74b8-3642-7ef36502d5f5/1200214944070.jpg/170x170bb.png",
-        "url": "https://music.apple.com/gb/album/airplane-mode/6805055407?uo=2"
+        "title": "Christmas Songs",
+        "artist": "Diana Krall",
+        "genre": "Festividades",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/be/7e/0ebe7ed7-c556-09dd-5a01-3f242d89ca39/14UMGIM42658.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/pt/album/christmas-songs/1440812728?uo=2"
       },
       {
         "rank": 45,
-        "title": "Mamma Mia! (The Movie Soundtrack feat. the Songs of ABBA) [Bonus Track Version]",
-        "artist": "Benny Andersson, Björn Ulvaeus, Meryl Streep & Amanda Seyfried",
-        "genre": "Musicales",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c5/3d/97/c53d978b-4433-743e-7a4b-e01942cd33ee/00602517784154.rgb.jpg/170x170bb.png",
-        "url": "https://music.apple.com/es/album/mamma-mia-the-movie-soundtrack-feat-the-songs-of/1440767912?uo=2"
+        "title": "The Hits - Chapter One",
+        "artist": "Backstreet Boys",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6b/e5/ee/6be5eeee-ba48-3686-2d31-ef9866ba94ab/012414177926.jpg/170x170bb.png",
+        "url": "https://music.apple.com/pt/album/the-hits-chapter-one/308522240?uo=2"
       },
       {
         "rank": 46,
-        "title": "The Odyssey (Original Motion Picture Soundtrack)",
-        "artist": "Ludwig Göransson",
-        "genre": "Banda sonora original",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/28/de/8528de5e-6fbb-012a-0c8b-b75562b426e0/961.jpg/170x170bb.png",
-        "url": "https://music.apple.com/pt/album/the-odyssey-original-motion-picture-soundtrack/6789293451?uo=2"
+        "title": "The Birth Of A King: Live In Concert (Deluxe)",
+        "artist": "Tommee Profitt",
+        "genre": "Holiday",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/c9/58/78c9582a-a64e-5443-aec7-90551a0244d9/26SYMIM36897.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/us/album/the-birth-of-a-king-live-in-concert-deluxe/6823405253?uo=2"
       },
       {
         "rank": 47,
-        "title": "1989 (Deluxe Edition)",
-        "artist": "Taylor Swift",
+        "title": "Up! (Red \"Pop\" Version)",
+        "artist": "Shania Twain",
         "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/57/5f/fe575f85-b843-e190-b043-2605d5f6ec59/14UMGIM34830.rgb.jpg/170x170bb.png",
-        "url": "https://music.apple.com/br/album/1989-deluxe-edition/1445881848?uo=2"
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d2/e7/3f/d2e73fb6-8409-93ec-6161-5ae178a070aa/10UMGIM12743.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/br/album/up-red-pop-version/1440870768?uo=2"
       },
       {
         "rank": 48,
-        "title": "Millennium",
-        "artist": "Backstreet Boys",
+        "title": "NOW That's What I Call An Era - Ballroom Blitz: 1967-1976",
+        "artist": "Various Artists",
         "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5f/6b/e9/5f6be919-1b9e-30ef-45b7-cc27fc428fd5/012414167224.jpg/170x170bb.png",
-        "url": "https://music.apple.com/gb/album/millennium/283567119?uo=2"
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/8f/6d/688f6d4a-59a7-9f92-86d9-7a5fd2b1c317/196874302347.jpg/170x170bb.png",
+        "url": "https://music.apple.com/gb/album/now-thats-what-i-call-an-era-ballroom-blitz-1967-1976/6823711755?uo=2"
       },
       {
         "rank": 49,
-        "title": "Born Slippy",
-        "artist": "Yves Deruyter",
-        "genre": "Trance",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/4d/19/5f/4d195f52-2f91-465f-7614-3a33fb56c188/5413647579115.png/170x170bb.png",
-        "url": "https://music.apple.com/es/album/born-slippy/1108145101?uo=2"
+        "title": "Tutte storie (Remastered 2021)",
+        "artist": "Eros Ramazzotti",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/9d/05/629d05bc-c1b8-fb82-67a7-c579fe6b72b7/886449477357.jpg/170x170bb.png",
+        "url": "https://music.apple.com/es/album/tutte-storie-remastered-2021/1589052822?uo=2"
       },
       {
         "rank": 50,
-        "title": "Entre eux deux",
-        "artist": "Melody Gardot & Philippe Powell",
-        "genre": "Jazz",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c6/90/30/c69030cc-00c7-f90a-c4ed-3030a0af5628/21UM1IM29911.rgb.jpg/170x170bb.png",
-        "url": "https://music.apple.com/pt/album/entre-eux-deux/1609264803?uo=2"
+        "title": "Live from Paris (Hippodrome de Vincennes, Paris, 4th July, 1987)",
+        "artist": "U2",
+        "genre": "Rock",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/90/43/d1904300-30fe-77cb-babf-23d1f71aa48c/00602517799844.rgb.jpg/170x170bb.png",
+        "url": "https://music.apple.com/pt/album/live-from-paris-hippodrome-de-vincennes-paris-4th-july-1987/1440744915?uo=2"
       }
     ],
     "songs": [
@@ -408,36 +408,28 @@
         "rank": 1,
         "title": "All I Want for Christmas Is You",
         "artist": "Mariah Carey",
-        "genre": "Christmas: Pop",
+        "genre": "Natal: Pop",
         "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/170x170bb.png",
         "url": ""
       },
       {
         "rank": 2,
-        "title": "Last Christmas (Single Version)",
-        "artist": "Wham!",
-        "genre": "Festividades",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/170x170bb.png",
+        "title": "Love is Blind (feat. Jung Kook)",
+        "artist": "CODE KUNST",
+        "genre": "K-Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/170x170bb.png",
         "url": ""
       },
       {
         "rank": 3,
-        "title": "Babydoll",
-        "artist": "Jamie Miller",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/170x170bb.png",
+        "title": "Movin' To The Sun",
+        "artist": "HUGEL, Imael Angel & Ultra Naté",
+        "genre": "Eletrónica",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/170x170bb.png",
         "url": ""
       },
       {
         "rank": 4,
-        "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-        "genre": "Alternative",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 5,
         "title": "Stop The Wedding!",
         "artist": "Ashe",
         "genre": "Pop",
@@ -445,215 +437,15 @@
         "url": ""
       },
       {
-        "rank": 6,
-        "title": "Flower In A Hurricane",
-        "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-        "genre": "Alternativo",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 7,
-        "title": "War",
-        "artist": "Hypnotic Brass Ensemble",
-        "genre": "Jazz",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/2a/d6/112ad626-37bb-8505-fd1f-c6bb6ee58c3e/mzi.astgcjol.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 8,
-        "title": "Movin' To The Sun",
-        "artist": "HUGEL, Imael Angel & Ultra Naté",
-        "genre": "Electronic",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 9,
-        "title": "Choosin' Texas",
-        "artist": "Ella Langley",
-        "genre": "Country",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 10,
-        "title": "Baby On The Radio Forever",
-        "artist": "Erasure",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/bb/e0/3abbe0a6-23bb-f3dc-ac56-0712a89e24ac/5400863219505_cover.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 11,
-        "title": "Underneath the Tree",
-        "artist": "Kelly Clarkson",
-        "genre": "Holiday",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/40/2d/ee402d50-4a55-bcbe-b71c-6690784d4d37/886444201209.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 12,
-        "title": "Run Away with Me",
-        "artist": "Carly Rae Jepsen",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/b9/9b/8eb99b2a-f730-0df5-3c2c-4175d57cd84d/15UMGIM31527.rgb.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 13,
-        "title": "Viva La Vida",
-        "artist": "Coldplay",
-        "genre": "Alternativo",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/aa/85/52aa851f-15b7-6322-f91f-df84b15b7b19/190295978044.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 14,
+        "rank": 5,
         "title": "Rise Slow",
         "artist": "Kimo Sounds",
-        "genre": "Eletrônica",
+        "genre": "Electronic",
         "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/170x170bb.png",
         "url": ""
       },
       {
-        "rank": 15,
-        "title": "It's the Most Wonderful Time of the Year",
-        "artist": "Andy Williams",
-        "genre": "Natal: Clássico",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/15/41/ce/1541cebb-e3fa-cdc3-29c3-d60d9f948251/886446180229.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 16,
-        "title": "Slagt",
-        "artist": "Heilung",
-        "genre": "Traditional Folk",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/14/30/1d1430de-59c1-2ea5-0068-c03cdd17383b/822603023886.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 17,
-        "title": "Sweet Child O' Mine",
-        "artist": "Guns N' Roses",
-        "genre": "Rock",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/47/b7/5647b700-6b9d-9e72-ec9f-51140b6d4492/00602567673781.rgb.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 18,
-        "title": "Boston",
-        "artist": "STELLA LEFTY",
-        "genre": "Country",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 19,
-        "title": "Two Days",
-        "artist": "Kimo Sounds",
-        "genre": "Electronic",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/65/e3/2465e3bc-b08e-3e22-0787-50f0e8bc5751/882422564465.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 20,
-        "title": "VALHALLA CALLING",
-        "artist": "Ragal Ironbull",
-        "genre": "Alternativa",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/f5/ce/3cf5ce7f-0eb7-ab67-d641-924cb9f96aef/7300349535632_cover.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 21,
-        "title": "Patient Zero",
-        "artist": "Taylor Swift",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/dd/fd/a0ddfd72-ee9e-f046-6466-a5dbefc696fa/26UM1IM21436.rgb.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 22,
-        "title": "BAD TIMES",
-        "artist": "Imael Angel & Cali Bee",
-        "genre": "Dance",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/48/e5/0848e51a-c14d-1d5f-494e-871b561ed0f4/26UM1IM27351.rgb.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 23,
-        "title": "Mama, Can You Hear Me",
-        "artist": "Everen Hale",
-        "genre": "Country",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/8a/9d/038a9d44-d0b5-acc2-2479-b87d2c89c7ec/artwork.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 24,
-        "title": "Snowman",
-        "artist": "Sia",
-        "genre": "Holiday",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 25,
-        "title": "Babydoll",
-        "artist": "Jamie Miller & Antonio Cipriano",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/85/94/a98594bd-8e36-7b9f-a59d-77a3a19eb9a1/26UM1IM19333.rgb.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 26,
-        "title": "Pós (Ao Vivo)",
-        "artist": "Felipe e Rodrigo",
-        "genre": "Sertanejo",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/ac/80/55ac8010-26ff-2719-6218-e5419e64b127/1200220202775.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 27,
-        "title": "AGUA",
-        "artist": "Maluma & Shakira",
-        "genre": "Pop en español",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/30/88/51308852-2879-70b1-6028-a5a589a692c9/196874698495.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 28,
-        "title": "Isaltino",
-        "artist": "Plutónio",
-        "genre": "Hip-Hop/Rap",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/4a/bb/c34abba0-7871-267d-b584-9375510945eb/196874900376.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 29,
-        "title": "home with you",
-        "artist": "FKA twigs",
-        "genre": "Eletrônica",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f5/90/ea/f590eabf-d737-e907-338b-73148d9fc898/889030019158.png/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 30,
-        "title": "Bonito, Bonito",
-        "artist": "Thiago Navarro Music",
-        "genre": "Pop en español",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/47/fc/7747fc1e-8167-5de6-b8e7-cf9b1038aea3/882436183713_cover.jpg/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 31,
-        "title": "Harboring Vengeance",
-        "artist": "The Interrupters",
-        "genre": "Alternative",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/14/ea/0614eaed-76e9-4d67-7d85-4b7966a2fff0/0045778055869.png/170x170bb.png",
-        "url": ""
-      },
-      {
-        "rank": 32,
+        "rank": 6,
         "title": "Breakaway",
         "artist": "Kelly Clarkson",
         "genre": "Pop",
@@ -661,7 +453,175 @@
         "url": ""
       },
       {
-        "rank": 33,
+        "rank": 7,
+        "title": "Babydoll",
+        "artist": "Jamie Miller",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 8,
+        "title": "Choosin' Texas",
+        "artist": "Ella Langley",
+        "genre": "Country",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 9,
+        "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "genre": "Alternative",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 10,
+        "title": "Flower In A Hurricane",
+        "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+        "genre": "Alternativo",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 11,
+        "title": "Snowman",
+        "artist": "Sia",
+        "genre": "Holiday",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 12,
+        "title": "Not Giving Up On Us",
+        "artist": "Martin Garrix & Aitana",
+        "genre": "Dance",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/ff/06/b6ff0680-de02-58f6-361a-7fcd0c21ab28/823375636151_Cover.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 13,
+        "title": "Underneath the Tree",
+        "artist": "Kelly Clarkson",
+        "genre": "Holiday",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/40/2d/ee402d50-4a55-bcbe-b71c-6690784d4d37/886444201209.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 14,
+        "title": "The End Of The World (From “Avengers: Doomsday”)",
+        "artist": "SIENNA SPIRO",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/03/d1/7203d10d-8688-fa29-2b5b-7eab7b028f47/26UM1IM47481.rgb.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 15,
+        "title": "Calico Christmas",
+        "artist": "Lana Del Rey",
+        "genre": "Holiday",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/47/20/91472036-e6b2-eca3-d14d-3b7e9144e4e8/26UM1IM53521.rgb.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 16,
+        "title": "Boston",
+        "artist": "STELLA LEFTY",
+        "genre": "Country",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 17,
+        "title": "Last Christmas (Single Version)",
+        "artist": "Wham!",
+        "genre": "Holiday",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 18,
+        "title": "Babydoll",
+        "artist": "Jamie Miller & Antonio Cipriano",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/85/94/a98594bd-8e36-7b9f-a59d-77a3a19eb9a1/26UM1IM19333.rgb.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 19,
+        "title": "Feliz Navidad",
+        "artist": "José Feliciano",
+        "genre": "Holiday",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 20,
+        "title": "BbY WOW",
+        "artist": "KAROL G, Judeline & rusowsky",
+        "genre": "Música latina urbana",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 21,
+        "title": "It's Beginning to Look a Lot like Christmas",
+        "artist": "Michael Bublé",
+        "genre": "Festividades",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 22,
+        "title": "Jingle Bell Rock",
+        "artist": "Bobby Helms",
+        "genre": "Holiday",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 23,
+        "title": "All Night Long (All Night)",
+        "artist": "Lionel Richie",
+        "genre": "R&B/soul",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/eb/98/82eb9852-fd06-697d-9630-bf4c3fe136ff/06UMGIM45469.rgb.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 24,
+        "title": "Everybody Wants to Rule the World",
+        "artist": "Tears for Fears",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/41/43/744143ae-afad-8380-106e-1c1bc48922e4/14UMGIM34762.rgb.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 25,
+        "title": "People You Know",
+        "artist": "Selena Gomez",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1d/5e/35/1d5e35f4-dbd3-f588-1f0b-1244fc2aad55/19UM1IM04673.rgb.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 26,
+        "title": "Touched by the BBC",
+        "artist": "Crewkerne Gazette",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/77/00/397700c9-7feb-60e0-79fd-03e169251e3d/artwork.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 27,
+        "title": "Mi Gran Amor",
+        "artist": "Luis Miguel",
+        "genre": "Música latina",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/d6/37/a8d6371d-702a-f4e4-0af8-bac084f1aefe/1200220514847.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 28,
         "title": "Vida Loka",
         "artist": "Plutónio",
         "genre": "Hip-Hop/Rap",
@@ -669,11 +629,51 @@
         "url": ""
       },
       {
+        "rank": 29,
+        "title": "Ordinary",
+        "artist": "Alex Warren",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/78/fb/4678fb84-d19e-f11b-93ff-4dc17660bff8/075679619075.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 30,
+        "title": "BATE COXA",
+        "artist": "PEDRO SAMPAIO, Mc Iguinho Ct, Gordinho Bolado & MC Marsha",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/eb/b2/89ebb256-fcc0-c379-f013-4f5ade0351f7/196874987421.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 31,
+        "title": "Remember the Dance",
+        "artist": "Brother Joe & Āelle",
+        "genre": "Country",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/27/ca/d3/27cad3a9-f96a-d201-18ed-b5ba16a00217/859763091233_cover.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 32,
+        "title": "Bonito, Bonito",
+        "artist": "Thiago Navarro Music",
+        "genre": "Pop en español",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/47/fc/7747fc1e-8167-5de6-b8e7-cf9b1038aea3/882436183713_cover.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
+        "rank": 33,
+        "title": "Beat It",
+        "artist": "Michael Jackson",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/170x170bb.png",
+        "url": ""
+      },
+      {
         "rank": 34,
-        "title": "Palillos y Panderos",
-        "artist": "Niña Pastori",
-        "genre": "Flamenco",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/e3/d2/40e3d2bd-9780-3ee0-d891-b38a554cc414/196872404715.jpg/170x170bb.png",
+        "title": "Run Away with Me",
+        "artist": "Carly Rae Jepsen",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/b9/9b/8eb99b2a-f730-0df5-3c2c-4175d57cd84d/15UMGIM31527.rgb.jpg/170x170bb.png",
         "url": ""
       },
       {
@@ -686,26 +686,26 @@
       },
       {
         "rank": 36,
-        "title": "Ladies And Gentlemen",
-        "artist": "Yurena",
-        "genre": "Dance",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/5d/f2/a65df279-d89f-1bb1-8f40-7d38a11913fb/711641294955.jpg/170x170bb.png",
+        "title": "Thriller",
+        "artist": "Michael Jackson",
+        "genre": "Pop",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/170x170bb.png",
         "url": ""
       },
       {
         "rank": 37,
-        "title": "Photograph",
-        "artist": "Ed Sheeran",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a7/7b/92/a77b92fc-d331-dd1b-8772-80597dc51fd0/dj.xllwtvne.jpg/170x170bb.png",
+        "title": "Sugar Baby Love",
+        "artist": "Fab2M",
+        "genre": "Disco",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/20/03/592003c7-ea0c-e31a-21fb-ef89be97ae7e/7333596753283.jpg/170x170bb.png",
         "url": ""
       },
       {
         "rank": 38,
-        "title": "Ordinary",
-        "artist": "Alex Warren",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/78/fb/4678fb84-d19e-f11b-93ff-4dc17660bff8/075679619075.jpg/170x170bb.png",
+        "title": "Taking Everything",
+        "artist": "Humans Musik & ANDRÉ (IT)",
+        "genre": "Dança",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/ba/13/31ba1349-4600-5234-5447-e6558ea88f15/820233753128.jpg/170x170bb.png",
         "url": ""
       },
       {
@@ -718,74 +718,74 @@
       },
       {
         "rank": 40,
-        "title": "A Sky Full of Stars",
-        "artist": "Coldplay",
-        "genre": "Alternativa",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/60/90/ad/6090adc3-8863-861d-afcc-23c55c6fe5da/dj.vmtulfyu.jpg/170x170bb.png",
+        "title": "Pós (Ao Vivo)",
+        "artist": "Felipe e Rodrigo",
+        "genre": "Sertanejo",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/ac/80/55ac8010-26ff-2719-6218-e5419e64b127/1200220202775.jpg/170x170bb.png",
         "url": ""
       },
       {
         "rank": 41,
-        "title": "Carry On Wayward Son",
-        "artist": "Kansas",
-        "genre": "Rock",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/56/5b/88/mzi.hpnqhyuu.jpg/170x170bb.png",
+        "title": "Fairytale of New York (feat. Kirsty MacColl)",
+        "artist": "The Pogues",
+        "genre": "Christmas",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/170x170bb.png",
         "url": ""
       },
       {
         "rank": 42,
-        "title": "La Esperanza de María (En Vivo)",
-        "artist": "Virgen de los Reyes",
-        "genre": "Instrumental",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8f/21/1c/8f211c89-1a41-52b5-4ecd-a07065e2c273/5063010991558_cover.jpg/170x170bb.png",
+        "title": "Era uma Vez",
+        "artist": "Kell Smith",
+        "genre": "Brasileira",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/b0/91/e8b091c1-6061-f5e8-e372-589d7bbe5f40/39853890124.jpg/170x170bb.png",
         "url": ""
       },
       {
         "rank": 43,
-        "title": "Training Season",
-        "artist": "Dua Lipa",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/82/89/15/828915ea-d716-61c4-3de7-ef00c1f800fb/5054197853630.jpg/170x170bb.png",
+        "title": "My Life My Rules",
+        "artist": "Yan Chiyo",
+        "genre": "Electrónica",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/09/3d/4e093dea-1efe-a0b6-94ea-cf3752661bc8/859751791282_cover.jpg/170x170bb.png",
         "url": ""
       },
       {
         "rank": 44,
-        "title": "Hard Candy Christmas",
-        "artist": "Dolly Parton",
-        "genre": "Christmas: Country",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/59/e5/6f/59e56f9c-645c-02c2-1020-1e96f5506d2b/dj.vwmzfxdz.jpg/170x170bb.png",
+        "title": "Atoladinha (Enterradinha) [feat. As Foguentas]",
+        "artist": "Bola De Fogo & DJ Marlboro",
+        "genre": "Brasileira",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6b/b4/c5/6bb4c588-066a-350c-c299-f09b62686b92/129709.jpg/170x170bb.png",
         "url": ""
       },
       {
         "rank": 45,
-        "title": "Horn of Plenty",
-        "artist": "James Newton Howard",
-        "genre": "Trilha sonora",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/76/88/32/76883241-fabe-3f57-41a1-78a952ccacbf/13UAEIM11952.rgb.jpg/170x170bb.png",
+        "title": "Through The White",
+        "artist": "Breaking Benjamin",
+        "genre": "Hard Rock",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/da/b2/a2dab213-1f23-fa6c-3efb-cbdf1d2a30a0/4099964274172.jpg/170x170bb.png",
         "url": ""
       },
       {
         "rank": 46,
-        "title": "Wrapped in Gold",
-        "artist": "Tom Grennan",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/19/2e/76192e65-6539-2cb3-6032-8c30abd87073/196874839300.jpg/170x170bb.png",
+        "title": "Linger",
+        "artist": "The Cranberries",
+        "genre": "Rock",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c8/85/b6c885de-fde6-d40d-c95a-d89ede4270ae/06UMGIM09433.rgb.jpg/170x170bb.png",
         "url": ""
       },
       {
         "rank": 47,
-        "title": "Thunderstruck",
-        "artist": "AC/DC",
-        "genre": "Hard rock",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/fc/c2/f8/fcc2f850-1d81-7440-c0a0-de7fcef1e911/dj.rrgizfic.jpg/170x170bb.png",
+        "title": "Palillos y Panderos",
+        "artist": "Niña Pastori",
+        "genre": "Flamenco",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/e3/d2/40e3d2bd-9780-3ee0-d891-b38a554cc414/196872404715.jpg/170x170bb.png",
         "url": ""
       },
       {
         "rank": 48,
-        "title": "Surfin' U.S.A.",
-        "artist": "The Beach Boys",
-        "genre": "Pop",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e7/23/02/e7230264-d5a9-a3b0-9eee-c6af522781fb/13UABIM59247.rgb.jpg/170x170bb.png",
+        "title": "Glamourosa (Rap Glamurosa)",
+        "artist": "MC Marcinho & DJ Marlboro",
+        "genre": "Funk",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f4/0b/be/f40bbe18-09d6-896b-0bc4-f19a984fbac8/195843.jpg/170x170bb.png",
         "url": ""
       },
       {
@@ -798,334 +798,320 @@
       },
       {
         "rank": 50,
-        "title": "La Nieve (Original song from the film La Bola Negra)",
-        "artist": "Guitarricadelafuente",
-        "genre": "Pop en español",
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/22/f7/f222f717-46b7-651c-76d1-e79e4ea28713/196874767580.jpg/170x170bb.png",
+        "title": "Postinho de Gasolina",
+        "artist": "João Gustavo e Murilo & Grelo",
+        "genre": "Música Latina",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/da/e5/90dae5bf-d2e5-0d0f-2a66-5007df7d1768/3778128.jpg/170x170bb.png",
         "url": ""
       }
     ],
     "artists": [
       {
         "rank": 1,
+        "name": "Michael Bublé",
+        "albums": 2,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Bubl%C3%A9%20(53695559289)%20(cropped).jpg?width=400"
+      },
+      {
+        "rank": 2,
         "name": "Various Artists",
         "albums": 3,
         "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/95/59/2495592b-000c-a34a-49f9-79ded119d7fb/196872207750.jpg/170x170bb.png",
         "photo": ""
       },
       {
-        "rank": 2,
-        "name": "Varios Artistas",
-        "albums": 2,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/eb/7f/e5eb7f22-3761-5c68-021c-25c9d87738ec/cover.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
         "rank": 3,
-        "name": "Peter Gabriel",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/df/92/58df923b-ea4e-b9d6-65d4-fcaa57013812/PG24_PeterGabriel_OI_3000pxls.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 4,
-        "name": "Michael Bublé",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 5,
         "name": "Mariah Carey",
         "albums": 1,
         "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/170x170bb.png",
         "photo": ""
       },
       {
-        "rank": 6,
-        "name": "Everen Hale",
+        "rank": 4,
+        "name": "Morphine",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/8a/9d/038a9d44-d0b5-acc2-2479-b87d2c89c7ec/artwork.jpg/170x170bb.png",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/0d/e6/670de61e-d45c-4265-2479-8a4eadaa03ad/0720841306702_Cover.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Sandman%20Mississippi%20Nights%201997.04.09.jpg?width=400"
+      },
+      {
+        "rank": 5,
+        "name": "Backstreet Boys",
+        "albums": 3,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/05/72/4f/05724f66-734b-9c82-8fa9-5df89b0d1726/mzi.hymiiwyl.jpg/170x170bb.png",
         "photo": ""
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "Ella Langley",
         "albums": 1,
         "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/35/03/26350323-d656-4817-49e6-4d658af8363a/196874332917.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ella%20Langley%202026%20(cropped).jpg?width=400"
+      },
+      {
+        "rank": 7,
+        "name": "Jean-Michel Jarre",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/4e/1b/834e1b5a-6394-e25c-ffeb-a50786fb4fb1/4099964277234.jpg/170x170bb.png",
         "photo": ""
       },
       {
         "rank": 8,
-        "name": "The Beach Boys",
+        "name": "Bruno Mars",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e7/23/02/e7230264-d5a9-a3b0-9eee-c6af522781fb/13UABIM59247.rgb.jpg/170x170bb.png",
-        "photo": ""
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/46/bf/ed46bf4e-7cb9-965a-54f3-03059977fe6c/075679589293.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/BrunoMars24KMagicWorldTourLive%20(cropped).jpg?width=400"
       },
       {
         "rank": 9,
-        "name": "Neil Young",
+        "name": "Novo Tom",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/45/41/4d45414c-6364-51cf-2874-7c8aa755caaa/mzi.oetoyyot.jpg/170x170bb.png",
-        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Neil%20Young%20Stavernfestivalen%202016%20(220929).jpg?width=400"
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/1d/df/8a/1ddf8a30-755c-6430-4513-3367066d5774/0.jpg/170x170bb.png",
+        "photo": ""
       },
       {
         "rank": 10,
-        "name": "CeeLo Green",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/0c/47/570c47fd-125f-e27b-af1d-4d6115c1b56a/075679959362.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 11,
-        "name": "Ferrugem",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/c9/1b/3cc91b83-9cf4-7f0a-2870-ad6909b65f74/1200220526697.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 12,
-        "name": "Vários intérpretes",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/53/64/17/53641712-5aac-e906-d9c2-de3b853193cf/cover.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 13,
-        "name": "Vince Guaraldi Trio",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/69/09/b6/6909b604-c967-e6cf-6b9b-dba54e42a2f2/22CRGIM33543.rgb.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 14,
-        "name": "Zé Ibarra",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/58/2d/58582ddf-09ae-1e7d-69ca-bc36d85c1034/711641310334.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 15,
-        "name": "Cliff Richard",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/2f/56/9c2f560f-a9aa-1dc3-aff5-4a4d76eecd69/1200214965921.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 16,
-        "name": "Ultraligera",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/1d/1b/2a1d1b93-f591-7a68-ab5e-55dbb4fedecb/1200214973834.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 17,
-        "name": "Ali Farka Touré & Toumani Diabaté",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3d/f8/a6/3df8a636-ec51-75b1-37ba-039302501a0f/0859381180807.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 18,
         "name": "Phil Wickham",
         "albums": 1,
         "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/d1/24/d2d1248a-d0ca-b7d7-b0ae-74b557d89bf7/196875002307.jpg/170x170bb.png",
         "photo": ""
       },
       {
-        "rank": 19,
-        "name": "Marília Mendonça",
+        "rank": 11,
+        "name": "ABBA",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1e/68/40/1e684061-025d-60a4-28d6-16cb4e0b37b7/7891430399023.jpg/170x170bb.png",
-        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Marilia%20Mendonca%20Pecuaria%20de%20Goiania%202018%202.jpg?width=400"
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ABBA%20-%20TopPop%201974%205.png?width=400"
+      },
+      {
+        "rank": 12,
+        "name": "Frank Sinatra",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b2/dd/ff/b2ddffc3-a222-6046-e40b-ddc154c9020b/13UAAIM05202.rgb.jpg/170x170bb.png",
+        "photo": ""
+      },
+      {
+        "rank": 13,
+        "name": "Boney M.",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features/21/d9/4d/dj.ncdclret.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Boney%20M%20in%20Haarlem%2C%201991%20-%2001.jpg?width=400"
+      },
+      {
+        "rank": 14,
+        "name": "Forrest Frank",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/5d/b2/aa5db205-ba4f-0c54-a40d-6b7bc4766d02/075679547330.jpg/170x170bb.png",
+        "photo": ""
+      },
+      {
+        "rank": 15,
+        "name": "Coldplay",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fa/41/1c/fa411c37-7a65-8a3e-71c9-4b566c49617c/5099967983858_1562x1562_300dpi.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ColdplayWembley120925%20(cropped).jpg?width=400"
+      },
+      {
+        "rank": 16,
+        "name": "Varios Artistas",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/eb/7f/e5eb7f22-3761-5c68-021c-25c9d87738ec/cover.jpg/170x170bb.png",
+        "photo": ""
+      },
+      {
+        "rank": 17,
+        "name": "Letta Mbulu",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/04/fd/77/04fd77c7-75eb-cd78-c49f-01ba1cde37d6/19UMGIM46800.rgb.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Letta%20Mbulu%201971.jpg?width=400"
+      },
+      {
+        "rank": 18,
+        "name": "szymeksy",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/3e/65/783e6550-f12b-07ce-3936-9fbfca77d5e8/1141597.jpg/170x170bb.png",
+        "photo": ""
+      },
+      {
+        "rank": 19,
+        "name": "Cliff Richard",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/2f/56/9c2f560f-a9aa-1dc3-aff5-4a4d76eecd69/1200214965921.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Cliff%20Richard%20-%20Old%20Royal%20Naval%20Yard%20Greenwich%20-%20Saturday%201st%20July%202017%20CliffGreenwich010717-43%20(35672276090)%20(cropped).jpg?width=400"
       },
       {
         "rank": 20,
-        "name": "Waldemar Bastos",
+        "name": "Ultraligera",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/70/56/43705641-59d3-402b-edf3-9320ba3d7b07/0680899002929.png/170x170bb.png",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/1d/1b/2a1d1b93-f591-7a68-ab5e-55dbb4fedecb/1200214973834.jpg/170x170bb.png",
         "photo": ""
       },
       {
         "rank": 21,
-        "name": "João Gomes, Mestrinho & Jota.pê",
+        "name": "Vários intérpretes",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/22/a8/bd22a8f9-4791-4271-4e8a-a51e58fca8c2/cover.jpg/170x170bb.png",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/15/41/ce/1541cebb-e3fa-cdc3-29c3-d60d9f948251/886446180229.jpg/170x170bb.png",
         "photo": ""
       },
       {
         "rank": 22,
-        "name": "Supertramp",
+        "name": "STARSET",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/c5/0e/09c50ebf-2f8a-055b-3f57-ecce12f8f1c9/26UMGIM11002.rgb.jpg/170x170bb.png",
-        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Supertramp0062.jpg?width=400"
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/0f/bc/280fbc08-3f98-3d04-b0a1-0d73455920ef/26CRGIM57298.rgb.jpg/170x170bb.png",
+        "photo": ""
       },
       {
         "rank": 23,
-        "name": "Leo Sayer",
+        "name": "Astrix & Infected Mushroom",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/82/f9/41/mzi.tubkqmbt.jpg/170x170bb.png",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/07/00/ea/0700ea2b-6251-a374-ea13-08d23c27a04f/192641281105_Cover.jpg/170x170bb.png",
         "photo": ""
       },
       {
         "rank": 24,
-        "name": "Dora Morelenbaum",
+        "name": "Wham!",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/ff/f2/9afff267-ed14-f804-21b7-25a4a1ebfc58/711641189190.jpg/170x170bb.png",
-        "photo": ""
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/d8/82/9dd882f9-154c-74fe-a689-0e809c56f644/196874733516.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Wham!%20circa%201984-1985%20(cropped).jpg?width=400"
       },
       {
         "rank": 25,
-        "name": "Michael Jackson",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b5/58/d3/b558d32f-24fd-c889-d544-bc4c96f6113e/dj.oinzmlgt.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 26,
-        "name": "Trijntje Oosterhuis",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/f8/df/6a/f8df6a84-ee5f-8a86-c649-0e5334bde077/05099960833655.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 27,
-        "name": "RAYE",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/05/10/5005106d-bb8a-32db-1172-f18405cf4a46/820200038890.jpg/170x170bb.png",
-        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Raye8888.jpg?width=400"
-      },
-      {
-        "rank": 28,
-        "name": "Fleetwood Mac",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d3/94/13/d39413b7-f646-e6a6-17b6-de58e899ddc2/603497848416.jpg/170x170bb.png",
-        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fleetwood%20Mac%20Billboard%201977.jpg?width=400"
-      },
-      {
-        "rank": 29,
-        "name": "Hans Zimmer",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/03/4e/57034ee1-2719-51b5-ecfe-b4cc56e6ae10/mzi.szmtwkur.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 30,
-        "name": "Tears for Fears",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/b8/8d/52b88da7-37ef-5246-4c71-d85d83217196/00731451487521.rgb.jpg/170x170bb.png",
-        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tears%20for%20Fears%202008.jpg?width=400"
-      },
-      {
-        "rank": 31,
-        "name": "Alanis Morissette",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/0b/05/c00b0532-1bd3-de7b-14d4-482e2f82be21/00823375487272_Cover.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 32,
-        "name": "Jorge & Mateus",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/c7/4a/c4c74aec-c44b-2bb5-8d8c-0ced03c777cf/7891430282424.jpg/170x170bb.png",
-        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/JeMperfil.jpg?width=400"
-      },
-      {
-        "rank": 33,
-        "name": "Taylor Swift",
-        "albums": 2,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/e6/06/ebe606da-e00f-82d3-47f3-b79904eed541/17UM1IM24651.rgb.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 34,
-        "name": "Duran Duran",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7c/bd/e0/7cbde0e8-7a1c-cfac-1747-11df33047364/5099902615950_1500x1500_300dpi.jpg/170x170bb.png",
-        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Duran%20Duran%201983.jpg?width=400"
-      },
-      {
-        "rank": 35,
         "name": "El Último de la Fila",
         "albums": 1,
         "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/18/bf/5c18bf4e-32a5-f084-2835-7dadb4ddf78d/26UM1IM20274.rgb.jpg/170x170bb.png",
         "photo": ""
       },
       {
-        "rank": 36,
-        "name": "Steppenwolf",
+        "rank": 26,
+        "name": "Howard Shore",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/61/f6/0d/61f60d42-7aeb-fdb5-8e5b-56b1b0c5edd2/00602567824435.rgb.jpg/170x170bb.png",
-        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Steppenwolf%20(1970).png?width=400"
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/de/f5/cddef582-a63b-1119-8983-53105a8f494d/mzi.bwecfgra.jpg/170x170bb.png",
+        "photo": ""
+      },
+      {
+        "rank": 27,
+        "name": "Paul McCartney",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/f4/de/e2f4de72-31a9-59ad-27bf-66c4a86fac61/26UM1IM13715.rgb.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ACL18051018-122%20(43716152470).jpg?width=400"
+      },
+      {
+        "rank": 28,
+        "name": "Vince Guaraldi Trio",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/69/09/b6/6909b604-c967-e6cf-6b9b-dba54e42a2f2/22CRGIM33543.rgb.jpg/170x170bb.png",
+        "photo": ""
+      },
+      {
+        "rank": 29,
+        "name": "Tears for Fears",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/75/a4/be75a4a4-9186-5bd9-850b-60b530ea70b0/17UM1IM32575.rgb.jpg/170x170bb.png",
+        "photo": ""
+      },
+      {
+        "rank": 30,
+        "name": "Diana Krall",
+        "albums": 2,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/06/1f/31061f75-4510-6450-e218-79b26049a953/07UMGIM11974.rgb.jpg/170x170bb.png",
+        "photo": ""
+      },
+      {
+        "rank": 31,
+        "name": "Estopa",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/a0/15/14a0159b-3a20-1781-08f5-7f3d2cbd392c/196874576571.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Estopa.jpg?width=400"
+      },
+      {
+        "rank": 32,
+        "name": "Alan Jackson",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/41/7b/68417bcb-8002-8a17-0445-a595b5d828b6/26UM1IM09872.rgb.jpg/170x170bb.png",
+        "photo": ""
+      },
+      {
+        "rank": 33,
+        "name": "The Hawkstone Farmers Choir",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/3b/01/003b0170-9fd6-571e-ac81-05cb9755dd60/885288483567.jpg/170x170bb.png",
+        "photo": ""
+      },
+      {
+        "rank": 34,
+        "name": "Rocío Jurado",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/f2/6e/66f26e89-4692-92a3-fef6-e27201877632/196874717752.jpg/170x170bb.png",
+        "photo": ""
+      },
+      {
+        "rank": 35,
+        "name": "Amira Willighagen",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3a/da/d9/3adad9a2-08a8-a8d3-a878-5f56e670471d/886444446990.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Amira-Willighagen-20160527.jpg?width=400"
+      },
+      {
+        "rank": 36,
+        "name": "Alanis Morissette",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/0b/05/c00b0532-1bd3-de7b-14d4-482e2f82be21/00823375487272_Cover.jpg/170x170bb.png",
+        "photo": ""
       },
       {
         "rank": 37,
-        "name": "Alleh",
+        "name": "Carly Simon",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/be/4d/36be4d07-145c-f740-9655-075e986d1905/196874962947.jpg/170x170bb.png",
-        "photo": ""
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/d7/f4/dbd7f48c-3fc8-3b01-edcf-a6b25e2a3f67/mzi.uofvzwkh.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Carly%20Simon%20(1989)%202.jpg?width=400"
       },
       {
         "rank": 38,
-        "name": "Taizé",
+        "name": "The Oxford Trinity Choir",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/6b/98/54/6b98544a-8561-19e0-d6d6-b57aac5d7d74/cover.jpg/170x170bb.png",
-        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Communaut%C3%A9%20des%20Fr%C3%A8res%20de%20Taiz%C3%A91.jpg?width=400"
-      },
-      {
-        "rank": 39,
-        "name": "Carpenters",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/60/e3/8a60e389-06f5-b075-4ae9-f3e77e583b13/00602567822059.rgb.jpg/170x170bb.png",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/04/8c/2a/048c2a7e-2116-8f5c-6097-1234205058c5/5060488940446.png/170x170bb.png",
         "photo": ""
       },
       {
-        "rank": 40,
-        "name": "Milton Nascimento & Lô Borges",
+        "rank": 39,
+        "name": "Michael Kiwanuka",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/16/fe/be/16febeb7-b081-c66c-a26b-1f7cd097bd45/19UMGIM66061.rgb.jpg/170x170bb.png",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/87/68/8a8768b3-d686-dac5-25da-fca1ea373114/25UMGIM95889.rgb.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Glasto24%202806%20300624%20(47%20of%20382)%20(53837926593)%20(cropped).jpg?width=400"
+      },
+      {
+        "rank": 40,
+        "name": "Bunbury",
+        "albums": 1,
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/eb/ee/3b/ebee3be7-d38b-30b3-edea-6f9226fdeb62/190295253509.jpg/170x170bb.png",
         "photo": ""
       },
       {
         "rank": 41,
-        "name": "James Blunt",
+        "name": "Tommee Profitt",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/8e/2b/178e2b94-8f53-74b8-3642-7ef36502d5f5/1200214944070.jpg/170x170bb.png",
-        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/James-Blunt3%20(cropped).jpg?width=400"
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/c9/58/78c9582a-a64e-5443-aec7-90551a0244d9/26SYMIM36897.rgb.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tommee%20Profitt%20Headshot%20in%20Studio.jpg?width=400"
       },
       {
         "rank": 42,
-        "name": "Benny Andersson, Björn Ulvaeus, Meryl Streep & Amanda Seyfried",
+        "name": "Shania Twain",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c5/3d/97/c53d978b-4433-743e-7a4b-e01942cd33ee/00602517784154.rgb.jpg/170x170bb.png",
-        "photo": ""
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d2/e7/3f/d2e73fb6-8409-93ec-6161-5ae178a070aa/10UMGIM12743.rgb.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shania%20Twain%20Glaston2024%202806%20300624%20(33%20of%20173)%20(53838111535)%20(cropped).jpg?width=400"
       },
       {
         "rank": 43,
-        "name": "Ludwig Göransson",
+        "name": "Eros Ramazzotti",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/28/de/8528de5e-6fbb-012a-0c8b-b75562b426e0/961.jpg/170x170bb.png",
-        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/LudwigGoransson-byPhilipRomano.jpg?width=400"
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/9d/05/629d05bc-c1b8-fb82-67a7-c579fe6b72b7/886449477357.jpg/170x170bb.png",
+        "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Eros%20Ramazzotti%20(21738687382)%20(cropped).jpg?width=400"
       },
       {
         "rank": 44,
-        "name": "Backstreet Boys",
+        "name": "U2",
         "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5f/6b/e9/5f6be919-1b9e-30ef-45b7-cc27fc428fd5/012414167224.jpg/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 45,
-        "name": "Yves Deruyter",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/4d/19/5f/4d195f52-2f91-465f-7614-3a33fb56c188/5413647579115.png/170x170bb.png",
-        "photo": ""
-      },
-      {
-        "rank": 46,
-        "name": "Melody Gardot & Philippe Powell",
-        "albums": 1,
-        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c6/90/30/c69030cc-00c7-f90a-c4ed-3030a0af5628/21UM1IM29911.rgb.jpg/170x170bb.png",
+        "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/90/43/d1904300-30fe-77cb-babf-23d1f71aa48c/00602517799844.rgb.jpg/170x170bb.png",
         "photo": ""
       }
     ]
