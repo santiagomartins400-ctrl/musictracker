@@ -1673,7 +1673,8 @@ const QUIZ_FALLBACK=[
   {artist:'Stevie Wonder',title:'Songs in the Key of Life',genre:'Soul'}
 ];
 const QUIZ_ROUNDS=10;
-let quiz={mode:null,n:0,score:0,q:null,answered:false};
+let quiz={mode:null,n:0,score:0,q:null,answered:false,saved:false};
+let quizDiff='facil';
 
 function quizPool(){
   const mine=db.filter(a=>a.artist&&a.title).map(a=>({artist:a.artist,title:a.title,genre:a.genre||''}));
@@ -1682,24 +1683,41 @@ function quizPool(){
 function shuffleArr(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
 // Gera uma pergunta: a resposta certa e três erradas distintas
 function makeQuestion(mode){
-  const pool=quizPool();
+  const n = quizDiff==='dificil' ? 6 : 4;
   const field = mode==='artist' ? 'artist' : mode==='album' ? 'title' : 'genre';
-  let src=pool.filter(x=>x[field]);
-  if(mode==='genre' && new Set(src.map(x=>x.genre)).size<4) src=QUIZ_FALLBACK;
-  const item=src[Math.floor(Math.random()*src.length)];
-  const correct=item[field];
-  const others=[...new Set(src.map(x=>x[field]).filter(v=>v!==correct))];
-  const wrong=shuffleArr(others).slice(0,3);
-  if(wrong.length<3) return makeQuestion(mode); // pool sem valores suficientes: tenta outro item
-  const prompt = mode==='artist' ? `De que artista é o álbum «${item.title}»?`
-               : mode==='album'  ? `Qual é um álbum de ${item.artist}?`
-               : `Que estilo musical é «${item.title}» de ${item.artist}?`;
-  return {prompt, options:shuffleArr([correct,...wrong]), correct};
+  for(let tries=0; tries<2; tries++){
+    let src = tries===0 ? quizPool() : QUIZ_FALLBACK;
+    src = src.filter(x=>x[field]);
+    const item = src[Math.floor(Math.random()*src.length)];
+    const correct = item[field];
+    const others = [...new Set(src.map(x=>x[field]).filter(v=>v!==correct))];
+    if(others.length >= n-1){
+      const wrong = shuffleArr(others).slice(0,n-1);
+      const prompt = mode==='artist' ? `De que artista é o álbum «${item.title}»?`
+                   : mode==='album'  ? `Qual é um álbum de ${item.artist}?`
+                   : `Que estilo musical é «${item.title}» de ${item.artist}?`;
+      return {prompt, options:shuffleArr([correct,...wrong]), correct, item};
+    }
+  }
+  return null;
 }
 function showQuizHome(){
   quiz={mode:null,n:0,score:0,q:null,answered:false};
   document.querySelectorAll('[data-quiz-mode]').forEach(b=>b.classList.remove('on'));
-  $('#qCard').innerHTML='<p class="adm-hint">Escolhe um tipo de quiz para começar.</p>';
+  document.querySelectorAll('[data-quiz-diff]').forEach(b=>b.classList.toggle('on',b.dataset.quizDiff===quizDiff));
+  $('#qCard').innerHTML='<p class="adm-hint">Escolhe um tipo de quiz para começar.</p>'+histHtml();
+}
+function histHtml(){
+  let h=[]; try{ h=JSON.parse(localStorage.getItem('mt-quiz-hist')||'[]'); }catch(e){}
+  if(!h.length) return '';
+  const names={artist:'Artista',album:'Álbum',genre:'Estilo'};
+  return `<h3 class="quiz-hist-h">Últimas jogadas</h3><ul class="quiz-hist">${h.map(x=>`<li><span>${esc(names[x.mode]||x.mode)} · ${x.diff==='dificil'?'difícil':'fácil'}</span><strong>${x.score}/${QUIZ_ROUNDS}</strong></li>`).join('')}</ul>`;
+}
+function saveHist(entry){
+  try{
+    const h=JSON.parse(localStorage.getItem('mt-quiz-hist')||'[]');
+    h.unshift(entry); localStorage.setItem('mt-quiz-hist', JSON.stringify(h.slice(0,8)));
+  }catch(e){}
 }
 function startQuiz(mode){
   quiz={mode,n:0,score:0,q:null,answered:false};
@@ -1711,6 +1729,7 @@ function nextQuestion(){
   quiz.q=makeQuestion(quiz.mode); quiz.answered=false; quiz.n++;
   $('#qCard').innerHTML=`
     <div class="quiz-top"><span>Pergunta ${quiz.n} de ${QUIZ_ROUNDS}</span><span>${quiz.score} certas</span></div>
+    ${quiz.q.item && quiz.q.item.cover ? `<img class="quiz-cover" src="${esc(quiz.q.item.cover)}" alt="">` : ''}
     <h2 class="quiz-q">${esc(quiz.q.prompt)}</h2>
     <div class="quiz-opts">${quiz.q.options.map((o,i)=>`<button type="button" class="quiz-opt" data-qopt="${i}">${esc(o)}</button>`).join('')}</div>
     <p class="quiz-fb" id="qFb" aria-live="polite"></p>
@@ -1731,6 +1750,7 @@ function answerQuiz(btn){
   const nx=$('#qNext'); nx.hidden=false; nx.textContent = quiz.n>=QUIZ_ROUNDS ? 'Ver resultado' : 'Seguinte';
 }
 function showQuizEnd(){
+  if(!quiz.saved){ quiz.saved=true; saveHist({mode:quiz.mode,diff:quizDiff,score:quiz.score,at:Date.now()}); }
   const pct=Math.round(quiz.score/QUIZ_ROUNDS*100);
   const msg = pct===100 ? 'Perfeito, conheces mesmo a música.' : pct>=60 ? 'Muito bem, estás no bom caminho.' : 'Há muito para descobrir. Joga outra vez.';
   $('#qCard').innerHTML=`
@@ -1741,6 +1761,8 @@ function showQuizEnd(){
     <button type="button" class="btn ghost" id="qBack">Escolher outro quiz</button></div>`;
 }
 $('#view-quiz').addEventListener('click',e=>{
+  const d=e.target.closest('[data-quiz-diff]');
+  if(d){ quizDiff=d.dataset.quizDiff; document.querySelectorAll('[data-quiz-diff]').forEach(b=>b.classList.toggle('on',b===d)); return; }
   const m=e.target.closest('[data-quiz-mode]'); if(m) return startQuiz(m.dataset.quizMode);
   const opt=e.target.closest('.quiz-opt'); if(opt) return answerQuiz(opt);
   if(e.target.closest('#qNext')) return nextQuestion();

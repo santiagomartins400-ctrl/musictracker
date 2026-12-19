@@ -694,3 +694,9 @@ section[id^="view-"]:not(.hidden){animation:mIn .55s cubic-bezier(.2,.9,.25,1) b
 .quiz-opt.wrong{background:rgba(255,69,58,.16);border-color:#ff453a}
 .quiz-fb{min-height:22px;margin:12px 0 0;color:var(--muted);font-weight:600}
 .quiz-next{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.quiz-cover{width:120px;height:120px;object-fit:cover;border-radius:14px;margin:0 0 14px;display:block;background:var(--panel2)}
+.quiz-hist-h{font-size:1rem;margin:26px 0 8px}
+.quiz-hist{list-style:none;margin:0;padding:0;max-width:680px}
+.quiz-hist li{display:flex;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line);color:var(--muted)}
+.quiz-hist li strong{color:var(--text)}
+

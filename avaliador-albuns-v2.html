@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#0f1013">
 <meta charset="utf-8">
-<script>const APP_VERSION='2.39.32';</script>
+<script>const APP_VERSION='2.39.33';</script>
 <script>try{document.documentElement.dataset.mode=localStorage.getItem("music-tracker-mode")==="dark"?"dark":"light"}catch(e){document.documentElement.dataset.mode="light"}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Music Tracker</title>
@@ -126,6 +126,10 @@
       <p class="eyebrow">Quiz</p>
       <h1>Testa o que sabes</h1>
       <p class="hero-sub">Dez perguntas por jogo. Usa os álbuns da tua biblioteca; se tiveres poucos, usamos uma lista de sugestões.</p>
+    </div>
+    <div class="themes" role="group" aria-label="Dificuldade" style="margin:8px 0 10px">
+      <button type="button" data-quiz-diff="facil" class="on">Fácil (4 opções)</button>
+      <button type="button" data-quiz-diff="dificil">Difícil (6 opções)</button>
     </div>
     <div class="themes" role="group" aria-label="Tipo de quiz" style="margin:8px 0 18px">
       <button type="button" data-quiz-mode="artist">Quem é o artista?</button>
