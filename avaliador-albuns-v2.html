@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#0f1013">
 <meta charset="utf-8">
-<script>const APP_VERSION='2.39.34';</script>
+<script>const APP_VERSION='2.39.35';</script>
 <script>try{document.documentElement.dataset.mode=localStorage.getItem("music-tracker-mode")==="dark"?"dark":"light"}catch(e){document.documentElement.dataset.mode="light"}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Music Tracker</title>
@@ -139,6 +139,7 @@
     <details class="q-artists" id="qArtistsBox">
       <summary>Escolher artistas (opcional)</summary>
       <p class="adm-hint">Marca os artistas para o quiz usar só os álbuns deles. Sem nada marcado, usa a biblioteca toda.</p>
+      <input class="q-artist-search" id="qArtistSearch" type="search" placeholder="Pesquisar artista" aria-label="Pesquisar artista">
       <div class="q-artist-list" id="qArtistList"></div>
     </details>
     <div class="quiz-card" id="qCard"><p class="adm-hint">Escolhe um tipo de quiz para começar.</p></div>
@@ -229,7 +230,8 @@
     <label class="pc-f">Cor de destaque<input id="pfColor" type="color" value="#0a84ff"></label>
     <label class="pc-f pc-wide">Bio<textarea id="pfBio" maxlength="160" rows="3" placeholder="Uma frase sobre o que ouves"></textarea></label>
     <label class="pc-f pc-wide">Álbum favorito<select id="pfAlbum"></select></label>
-    <fieldset class="pc-f pc-wide pc-artists"><legend>Artistas favoritos (até 5)</legend><div id="pfArtists" class="q-artist-list"></div></fieldset>
+    <fieldset class="pc-f pc-wide pc-artists"><legend>Artistas favoritos (até 5)</legend><input class="pc-search" id="pfArtistSearch" type="search" placeholder="Pesquisar artista" aria-label="Pesquisar artista">
+    <div id="pfArtists" class="q-artist-list"></div></fieldset>
   </div>
   <div class="adm-row"><button class="btn primary" id="pfSave" type="button">Guardar perfil</button></div>
   <div class="pc-high" id="profHighlights"></div>

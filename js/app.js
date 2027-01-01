@@ -1815,6 +1815,14 @@ function showQuizEnd(){
     <div class="quiz-next"><button type="button" class="btn primary" data-quiz-mode="${quiz.mode}">Jogar outra vez</button>
     <button type="button" class="btn ghost" id="qBack">Escolher outro quiz</button></div>`;
 }
+function filterArtistList(input, listSel){
+  const q=input.value.trim().toLowerCase();
+  document.querySelectorAll(listSel+' .q-artist').forEach(l=>{ l.hidden = !!q && !l.textContent.toLowerCase().includes(q); });
+}
+document.addEventListener('input',e=>{
+  if(e.target.id==='qArtistSearch') filterArtistList(e.target,'#qArtistList');
+  if(e.target.id==='pfArtistSearch') filterArtistList(e.target,'#pfArtists');
+});
 $('#view-quiz').addEventListener('change',e=>{
   if(!e.target.matches('[data-qartist]')) return;
   quizArtists=[...document.querySelectorAll('[data-qartist]:checked')].map(b=>b.dataset.qartist);
