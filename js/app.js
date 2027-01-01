@@ -1710,16 +1710,63 @@ const QUIZ_FALLBACK=[
   {artist:'Beyoncé',title:'Lemonade',genre:'Pop'},
   {artist:'Pink Floyd',title:'The Dark Side of the Moon',genre:'Rock progressivo'},
   {artist:'Amália Rodrigues',title:'Busto',genre:'Fado'},
-  {artist:'Stevie Wonder',title:'Songs in the Key of Life',genre:'Soul'}
+  {artist:'Stevie Wonder',title:'Songs in the Key of Life',genre:'Soul'},
+  {artist:'The Beatles',title:'Abbey Road',genre:'Rock'},
+  {artist:'Led Zeppelin',title:'Led Zeppelin IV',genre:'Rock'},
+  {artist:'Queen',title:'A Night at the Opera',genre:'Rock'},
+  {artist:'The Rolling Stones',title:'Exile on Main St.',genre:'Rock'},
+  {artist:'David Bowie',title:'The Rise and Fall of Ziggy Stardust and the Spiders from Mars',genre:'Rock'},
+  {artist:'Jimi Hendrix',title:'Are You Experienced',genre:'Rock'},
+  {artist:'Fleetwood Mac',title:'Rumours',genre:'Rock'},
+  {artist:'Arctic Monkeys',title:'AM',genre:'Rock'},
+  {artist:'Sigur Rós',title:'Ágætis byrjun',genre:'Rock alternativo'},
+  {artist:'The Velvet Underground',title:'The Velvet Underground & Nico',genre:'Rock'},
+  {artist:'Black Sabbath',title:'Paranoid',genre:'Heavy metal'},
+  {artist:'Metallica',title:'Master of Puppets',genre:'Thrash metal'},
+  {artist:'Ramones',title:'Ramones',genre:'Punk'},
+  {artist:'The Clash',title:'London Calling',genre:'Punk'},
+  {artist:'Talking Heads',title:'Remain in Light',genre:'New wave'},
+  {artist:'Michael Jackson',title:'Thriller',genre:'Pop'},
+  {artist:'Madonna',title:'Like a Prayer',genre:'Pop'},
+  {artist:'Prince',title:'Purple Rain',genre:'Pop'},
+  {artist:'Marvin Gaye',title:"What's Going On",genre:'Soul'},
+  {artist:'Aretha Franklin',title:'I Never Loved a Man the Way I Love You',genre:'Soul'},
+  {artist:'Sade',title:'Diamond Life',genre:'Soul'},
+  {artist:'Lauryn Hill',title:'The Miseducation of Lauryn Hill',genre:'R&B/Soul'},
+  {artist:"D'Angelo",title:'Voodoo',genre:'R&B/Soul'},
+  {artist:'Erykah Badu',title:"Mama's Gun",genre:'R&B/Soul'},
+  {artist:'OutKast',title:'Aquemini',genre:'Hip-Hop'},
+  {artist:'Nas',title:'Illmatic',genre:'Hip-Hop'},
+  {artist:'The Notorious B.I.G.',title:'Ready to Die',genre:'Hip-Hop'},
+  {artist:'2Pac',title:'All Eyez on Me',genre:'Hip-Hop'},
+  {artist:'Kraftwerk',title:'Computer World',genre:'Eletrónica'},
+  {artist:'Aphex Twin',title:'Selected Ambient Works 85–92',genre:'Eletrónica'},
+  {artist:'Massive Attack',title:'Mezzanine',genre:'Trip hop'},
+  {artist:'Portishead',title:'Dummy',genre:'Trip hop'},
+  {artist:'Björk',title:'Homogenic',genre:'Art pop'},
+  {artist:'John Coltrane',title:'A Love Supreme',genre:'Jazz'},
+  {artist:'Herbie Hancock',title:'Head Hunters',genre:'Jazz'},
+  {artist:'Billie Holiday',title:'Lady in Satin',genre:'Jazz'},
+  {artist:'Johnny Cash',title:'At Folsom Prison',genre:'Country'},
+  {artist:'Bob Dylan',title:'Blood on the Tracks',genre:'Folk'},
+  {artist:'Joni Mitchell',title:'Blue',genre:'Folk'},
+  {artist:'Simon & Garfunkel',title:'Bridge over Troubled Water',genre:'Folk'},
+  {artist:'Bon Iver',title:'For Emma, Forever Ago',genre:'Folk'}
 ];
 const QUIZ_ROUNDS=10;
 let quiz={mode:null,n:0,score:0,q:null,answered:false,saved:false};
 let quizDiff='facil';
 
 let quizArtists=[];
+// Todos os artistas: os da biblioteca (com capa) mais os da lista incluída, sem repetidos
 function basePool(){
   const mine=db.filter(a=>a.artist&&a.title).map(a=>({artist:a.artist,title:a.title,genre:a.genre||'',cover:a.cover||''}));
-  return mine.length>=4 ? mine : QUIZ_FALLBACK;
+  const seen=new Set(), out=[];
+  for(const x of [...mine, ...QUIZ_FALLBACK]){
+    const k=x.artist+'|'+x.title;
+    if(!seen.has(k)){ seen.add(k); out.push(x); }
+  }
+  return out;
 }
 function quizPool(){
   const pool=basePool();
