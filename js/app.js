@@ -1377,9 +1377,49 @@ function renderProfile(){
   $('#accIn').hidden = !!u;
   $('#accOut').hidden = !u;
   refreshSpotifyButton();
-  $('#profName').textContent = u ? u.split('@')[0] : 'Visitante';
-  $('#profSub').textContent = u ? 'Sessão iniciada. As tuas avaliações ficam guardadas nesta conta.' : 'Entra para guardar a tua conta e as tuas avaliações.';
+  const pf=loadProfile();
+  $('#profName').textContent = pf.name || (u ? u.split('@')[0] : 'Visitante');
+  $('#profSub').textContent = pf.bio || (u ? 'Sessão iniciada. As tuas avaliações ficam guardadas nesta conta.' : 'Entra para guardar a tua conta e as tuas avaliações.');
+  applyProfileColor(pf.color);
+  renderProfileCustom();
 }
+
+/* ---------- Personalização do perfil (guardada neste dispositivo) ---------- */
+var PROFILE_KEY='mt-profile';
+function loadProfile(){ try{ return JSON.parse(localStorage.getItem(PROFILE_KEY)||'{}'); }catch(e){ return {}; } }
+function applyProfileColor(c){
+  const v=$('#view-profile');
+  if(c) v.style.setProperty('--accent', c); else v.style.removeProperty('--accent');
+}
+function renderProfileCustom(){
+  const pf=loadProfile();
+  const albums=db.filter(a=>a.title);
+  const artists=[...new Set(db.filter(a=>a.artist).map(a=>a.artist))].sort((a,b)=>a.localeCompare(b));
+  $('#pfName').value = pf.name || '';
+  $('#pfBio').value = pf.bio || '';
+  $('#pfColor').value = pf.color || '#0a84ff';
+  $('#pfAlbum').innerHTML = '<option value="">— nenhum —</option>' + albums.map(a=>`<option value="${esc(a.id||a.sourceId||a.title)}"${pf.album===(a.id||a.sourceId||a.title)?' selected':''}>${esc(a.title)} · ${esc(a.artist||'')}</option>`).join('');
+  const fav=pf.artists||[];
+  $('#pfArtists').innerHTML = artists.length ? artists.map(n=>`<label class="q-artist"><input type="checkbox" data-pfartist="${esc(n)}"${fav.includes(n)?' checked':''}> ${esc(n)}</label>`).join('') : '<p class="adm-hint">Adiciona álbuns à biblioteca para escolher artistas.</p>';
+  const favAlbum=albums.find(a=>(a.id||a.sourceId||a.title)===pf.album);
+  $('#profHighlights').innerHTML = (favAlbum || fav.length) ? `
+    <h3>Destaques</h3>
+    ${favAlbum ? `<div class="pc-fav">${favAlbum.cover?`<img src="${esc(favAlbum.cover)}" alt="">`:''}<div><strong>${esc(favAlbum.title)}</strong><br><span class="adm-hint">${esc(favAlbum.artist||'')}</span></div></div>` : ''}
+    ${fav.length ? `<div class="pc-chips">${fav.map(n=>`<span class="pc-chip">${esc(n)}</span>`).join('')}</div>` : ''}` : '';
+}
+$('#pfSave').addEventListener('click',()=>{
+  const artists=[...document.querySelectorAll('[data-pfartist]:checked')].map(b=>b.dataset.pfartist).slice(0,5);
+  const data={
+    name:$('#pfName').value.trim(),
+    bio:$('#pfBio').value.trim(),
+    color:$('#pfColor').value,
+    album:$('#pfAlbum').value,
+    artists
+  };
+  try{ localStorage.setItem(PROFILE_KEY, JSON.stringify(data)); }catch(e){}
+  renderProfile();
+  toast('Perfil guardado');
+});
 
 /* ---------- Perfil e amigos (precisa do servidor de contas) ---------- */
 let meSocial = null;
@@ -1676,16 +1716,25 @@ const QUIZ_ROUNDS=10;
 let quiz={mode:null,n:0,score:0,q:null,answered:false,saved:false};
 let quizDiff='facil';
 
-function quizPool(){
-  const mine=db.filter(a=>a.artist&&a.title).map(a=>({artist:a.artist,title:a.title,genre:a.genre||''}));
+let quizArtists=[];
+function basePool(){
+  const mine=db.filter(a=>a.artist&&a.title).map(a=>({artist:a.artist,title:a.title,genre:a.genre||'',cover:a.cover||''}));
   return mine.length>=4 ? mine : QUIZ_FALLBACK;
+}
+function quizPool(){
+  const pool=basePool();
+  return quizArtists.length ? pool.filter(x=>quizArtists.includes(x.artist)) : pool;
+}
+function renderQuizArtists(){
+  const names=[...new Set(basePool().map(x=>x.artist))].sort((a,b)=>a.localeCompare(b));
+  $('#qArtistList').innerHTML = names.map(n=>`<label class="q-artist"><input type="checkbox" data-qartist="${esc(n)}"${quizArtists.includes(n)?' checked':''}> ${esc(n)}</label>`).join('') || '<p class="adm-hint">Ainda não há artistas na biblioteca.</p>';
 }
 function shuffleArr(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
 // Gera uma pergunta: a resposta certa e três erradas distintas
 function makeQuestion(mode){
   const n = quizDiff==='dificil' ? 6 : 4;
   const field = mode==='artist' ? 'artist' : mode==='album' ? 'title' : 'genre';
-  for(let tries=0; tries<2; tries++){
+  for(let tries=0; tries<(quizArtists.length?1:2); tries++){
     let src = tries===0 ? quizPool() : QUIZ_FALLBACK;
     src = src.filter(x=>x[field]);
     const item = src[Math.floor(Math.random()*src.length)];
@@ -1705,6 +1754,7 @@ function showQuizHome(){
   quiz={mode:null,n:0,score:0,q:null,answered:false};
   document.querySelectorAll('[data-quiz-mode]').forEach(b=>b.classList.remove('on'));
   document.querySelectorAll('[data-quiz-diff]').forEach(b=>b.classList.toggle('on',b.dataset.quizDiff===quizDiff));
+  renderQuizArtists();
   $('#qCard').innerHTML='<p class="adm-hint">Escolhe um tipo de quiz para começar.</p>'+histHtml();
 }
 function histHtml(){
@@ -1726,7 +1776,12 @@ function startQuiz(mode){
 }
 function nextQuestion(){
   if(quiz.n>=QUIZ_ROUNDS){ return showQuizEnd(); }
-  quiz.q=makeQuestion(quiz.mode); quiz.answered=false; quiz.n++;
+  quiz.q=makeQuestion(quiz.mode);
+  if(!quiz.q){
+    $('#qCard').innerHTML='<p class="adm-hint">Com estes artistas não há álbuns suficientes para esta pergunta. Marca mais artistas ou escolhe outro tipo de quiz.</p>';
+    return;
+  }
+  quiz.answered=false; quiz.n++;
   $('#qCard').innerHTML=`
     <div class="quiz-top"><span>Pergunta ${quiz.n} de ${QUIZ_ROUNDS}</span><span>${quiz.score} certas</span></div>
     ${quiz.q.item && quiz.q.item.cover ? `<img class="quiz-cover" src="${esc(quiz.q.item.cover)}" alt="">` : ''}
@@ -1760,6 +1815,10 @@ function showQuizEnd(){
     <div class="quiz-next"><button type="button" class="btn primary" data-quiz-mode="${quiz.mode}">Jogar outra vez</button>
     <button type="button" class="btn ghost" id="qBack">Escolher outro quiz</button></div>`;
 }
+$('#view-quiz').addEventListener('change',e=>{
+  if(!e.target.matches('[data-qartist]')) return;
+  quizArtists=[...document.querySelectorAll('[data-qartist]:checked')].map(b=>b.dataset.qartist);
+});
 $('#view-quiz').addEventListener('click',e=>{
   const d=e.target.closest('[data-quiz-diff]');
   if(d){ quizDiff=d.dataset.quizDiff; document.querySelectorAll('[data-quiz-diff]').forEach(b=>b.classList.toggle('on',b===d)); return; }

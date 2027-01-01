@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#0f1013">
 <meta charset="utf-8">
-<script>const APP_VERSION='2.39.33';</script>
+<script>const APP_VERSION='2.39.34';</script>
 <script>try{document.documentElement.dataset.mode=localStorage.getItem("music-tracker-mode")==="dark"?"dark":"light"}catch(e){document.documentElement.dataset.mode="light"}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Music Tracker</title>
@@ -136,6 +136,11 @@
       <button type="button" data-quiz-mode="album">Qual é o álbum?</button>
       <button type="button" data-quiz-mode="genre">Qual é o estilo?</button>
     </div>
+    <details class="q-artists" id="qArtistsBox">
+      <summary>Escolher artistas (opcional)</summary>
+      <p class="adm-hint">Marca os artistas para o quiz usar só os álbuns deles. Sem nada marcado, usa a biblioteca toda.</p>
+      <div class="q-artist-list" id="qArtistList"></div>
+    </details>
     <div class="quiz-card" id="qCard"><p class="adm-hint">Escolhe um tipo de quiz para começar.</p></div>
   </section>
   <section id="view-charts" class="hidden">
@@ -216,6 +221,19 @@
         <section class="adm" id="friendsBox" aria-labelledby="friendsTitle"></section>
       </div>
       <p class="adm-hint" style="margin:0 0 12px"><a href="privacidade.html">Política de privacidade</a></p>
+<section class="adm" id="profCustom" aria-labelledby="pcTitle">
+  <h3 id="pcTitle">Personalizar perfil</h3>
+  <p class="adm-hint">Fica guardado neste dispositivo.</p>
+  <div class="pc-grid">
+    <label class="pc-f">Nome<input id="pfName" maxlength="30" type="text" placeholder="Como queres aparecer"></label>
+    <label class="pc-f">Cor de destaque<input id="pfColor" type="color" value="#0a84ff"></label>
+    <label class="pc-f pc-wide">Bio<textarea id="pfBio" maxlength="160" rows="3" placeholder="Uma frase sobre o que ouves"></textarea></label>
+    <label class="pc-f pc-wide">Álbum favorito<select id="pfAlbum"></select></label>
+    <fieldset class="pc-f pc-wide pc-artists"><legend>Artistas favoritos (até 5)</legend><div id="pfArtists" class="q-artist-list"></div></fieldset>
+  </div>
+  <div class="adm-row"><button class="btn primary" id="pfSave" type="button">Guardar perfil</button></div>
+  <div class="pc-high" id="profHighlights"></div>
+</section>
 <section class="adm" id="secAcc" aria-labelledby="secTitle" hidden>
   <h3 id="secTitle">Conta e segurança</h3>
   <p class="adm-hint" id="secStatus"></p>
